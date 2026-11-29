@@ -4,8 +4,57 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 29 Nov 2026 01:40:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 09:25:54 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Bernabéu nadal gwizda na Viníciusa]]></title>
+            <link>https://www.realmadryt.pl/news/154486-bernabeu-nadal-gwizda-na-viniciusa</link>
+            <pubDate>Sun, 29 Nov 2026 10:24:00 GMT</pubDate>
+            <description><![CDATA[Kibice wciąż nie ufają Brazylijczykowi]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mourinho piątym trenerem z największą liczbą meczów w historii klubu]]></title>
+            <link>https://www.realmadryt.pl/news/154485-mourinho-piatym-trenerem-z-najwieksza-liczba-meczow-w-historii-klubu</link>
+            <pubDate>Sun, 29 Nov 2026 10:24:00 GMT</pubDate>
+            <description><![CDATA[Portugalczyk zrównał się z Beenhakkerem]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Kartka z kalendarza: 30 listopada]]></title>
+            <link>https://www.realmadryt.pl/news/154482-kartka-z-kalendarza-30-listopada</link>
+            <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
+            <description><![CDATA[Hat-trick Bale'a i wygrana z Monachijczykami]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Quique Sánchez Flores: Trzeba zachować w pamięci tę historyczną datę]]></title>
+            <link>https://www.realmadryt.pl/news/154481-quique-sanchez-flores-trzeba-zachowac-w-pamieci-te-historyczna-date</link>
+            <pubDate>Sun, 29 Nov 2026 08:15:00 GMT</pubDate>
+            <description><![CDATA[Konferencja prasowa trenera Deportivo Alavés]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Vinícius winny?]]></title>
+            <link>https://www.realmadryt.pl/news/154483-glos-kibica-vinicius-winny</link>
+            <pubDate>Sun, 29 Nov 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[VAR wskazuje na brak kontraktu, a Real Madrid TV odpowiada inną powtórką [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/154484-var-wskazuje-na-brak-kontraktu-a-real-madrid-tv-odpowiada-inna-powtorka-video</link>
+            <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[Wiele kontrowersji przy wyrzuceniu Anglika]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Żaden z piłkarzy Realu nie wypowiedział się po porażce z Alavés]]></title>
+            <link>https://www.realmadryt.pl/news/154474-zaden-z-pilkarzy-realu-nie-wypowiedzial-sie-po-porazce-z-alaves</link>
+            <pubDate>Sun, 29 Nov 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Tradycja]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/154480-dzisiejsze-okladki</link>
@@ -39,55 +88,6 @@
             <link>https://www.realmadryt.pl/news/154476-angel-perez-stworzylismy-historie-i-zasluzylismy-na-to</link>
             <pubDate>Sat, 28 Nov 2026 23:30:00 GMT</pubDate>
             <description><![CDATA[Wypowiedzi strzelca gola]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Tym razem remontady nie było]]></title>
-            <link>https://www.realmadryt.pl/news/154475-tym-razem-remontady-nie-bylo</link>
-            <pubDate>Sat, 28 Nov 2026 23:19:00 GMT</pubDate>
-            <description><![CDATA[Real znów przegrał pierwszą połowę, ale strat już nie odrobił]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oceń piłkarzy po meczu z Alavés]]></title>
-            <link>https://www.realmadryt.pl/news/154472-ocen-pilkarzy-po-meczu-z-alaves</link>
-            <pubDate>Sat, 28 Nov 2026 23:07:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do wspólnego wystawiania not]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Niespodziewana strata punktów]]></title>
-            <link>https://www.realmadryt.pl/news/154473-niespodziewana-strata-punktow</link>
-            <pubDate>Sat, 28 Nov 2026 20:49:00 GMT</pubDate>
-            <description><![CDATA[Bez remontady i ze stratą Bellinghama]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Real Madryt – Deportivo Alavés: Znamy składy!]]></title>
-            <link>https://www.realmadryt.pl/news/154471-real-madryt-deportivo-alaves-znamy-sklady</link>
-            <pubDate>Sat, 28 Nov 2026 19:42:00 GMT</pubDate>
-            <description><![CDATA[Wiemy, na kogo postawił Mourinho]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Pojedynek magików]]></title>
-            <link>https://www.realmadryt.pl/news/154470-pojedynek-magikow</link>
-            <pubDate>Sat, 28 Nov 2026 17:17:00 GMT</pubDate>
-            <description><![CDATA[Denis Suárez i Güler to najczęściej kreujący sytuacje gracze La Ligi]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Güler napędza Real Madryt]]></title>
-            <link>https://www.realmadryt.pl/news/154468-guler-napedza-real-madryt</link>
-            <pubDate>Sat, 28 Nov 2026 16:55:00 GMT</pubDate>
-            <description><![CDATA[Czwarty zawodnik w Europie z największą liczbą wykreowanych sytuacji]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Romano: Jedynym zimowym transferem będzie JJ Gabriel]]></title>
-            <link>https://www.realmadryt.pl/news/154466-romano-jedynym-zimowym-transferem-bedzie-jj-gabriel</link>
-            <pubDate>Sat, 28 Nov 2026 16:30:00 GMT</pubDate>
-            <description><![CDATA[Włoski dziennikarz o nadchodzących ruchach klubu]]></description>
         </item>
         
 </channel>
