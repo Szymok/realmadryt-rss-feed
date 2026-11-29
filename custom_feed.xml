@@ -4,11 +4,67 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 29 Nov 2026 09:25:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 18:03:36 GMT</lastBuildDate>
     
         <item>
-            <title><![CDATA[Bernabéu nadal gwizda na Viníciusa]]></title>
-            <link>https://www.realmadryt.pl/news/154486-bernabeu-nadal-gwizda-na-viniciusa</link>
+            <title><![CDATA[„Jestem w 100% pewien, że był kontakt z moim kolanem”]]></title>
+            <link>https://www.realmadryt.pl/news/154495-jestem-w-100-pewien-ze-byl-kontakt-z-moim-kolanem</link>
+            <pubDate>Sun, 29 Nov 2026 18:00:00 GMT</pubDate>
+            <description><![CDATA[Bellingham skomentował wczorajsze kontrowersje]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Bezbramkowy remis Castilli]]></title>
+            <link>https://www.realmadryt.pl/news/154494-bezbramkowy-remis-castilli</link>
+            <pubDate>Sun, 29 Nov 2026 17:59:00 GMT</pubDate>
+            <description><![CDATA[Podział punktów z Rayo Majadahonda]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Barcelona ucieka na sześć punktów]]></title>
+            <link>https://www.realmadryt.pl/news/154492-barcelona-ucieka-na-szesc-punktow</link>
+            <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[Pewne zwycięstwo z Deportivo A Coruña]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[José Mourinho wytłumaczył zdjęcie Ardy Gülera i pozostawienie Viníciusa]]></title>
+            <link>https://www.realmadryt.pl/news/154491-jose-mourinho-wytlumaczyl-zdjecie-ardy-gulera-i-pozostawienie-viniciusa</link>
+            <pubDate>Sun, 29 Nov 2026 13:07:00 GMT</pubDate>
+            <description><![CDATA[Jak wyglądały statystyki dotyczące tej decyzji?]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[AS: Real ma opcję pierwokupu Nico Paza]]></title>
+            <link>https://www.realmadryt.pl/news/154490-as-real-ma-opcje-pierwokupu-nico-paza</link>
+            <pubDate>Sun, 29 Nov 2026 13:04:00 GMT</pubDate>
+            <description><![CDATA[Jak również opcję jego odkupu]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Oceny zawodników po meczu z Alavés]]></title>
+            <link>https://www.realmadryt.pl/news/154489-oceny-zawodnikow-po-meczu-z-alaves</link>
+            <pubDate>Sun, 29 Nov 2026 12:40:00 GMT</pubDate>
+            <description><![CDATA[Jak wspólnie oceniliśmy wczorajsze występy?]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Królewscy otrzymali dzień wolny]]></title>
+            <link>https://www.realmadryt.pl/news/154488-krolewscy-otrzymali-dzien-wolny</link>
+            <pubDate>Sun, 29 Nov 2026 12:31:00 GMT</pubDate>
+            <description><![CDATA[Kolejny mecz w środę]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Krótki wyjazd do przedostatniej drużyny w tabeli]]></title>
+            <link>https://www.realmadryt.pl/news/154487-krotki-wyjazd-do-przedostatniej-druzyny-w-tabeli</link>
+            <pubDate>Sun, 29 Nov 2026 10:46:00 GMT</pubDate>
+            <description><![CDATA[Castilla zagra z Rayo Majadahonda]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Bernabéu nadal gwiżdże na Viníciusa]]></title>
+            <link>https://www.realmadryt.pl/news/154486-bernabeu-nadal-gwizdze-na-viniciusa</link>
             <pubDate>Sun, 29 Nov 2026 10:24:00 GMT</pubDate>
             <description><![CDATA[Kibice wciąż nie ufają Brazylijczykowi]]></description>
         </item>
@@ -32,62 +88,6 @@
             <link>https://www.realmadryt.pl/news/154481-quique-sanchez-flores-trzeba-zachowac-w-pamieci-te-historyczna-date</link>
             <pubDate>Sun, 29 Nov 2026 08:15:00 GMT</pubDate>
             <description><![CDATA[Konferencja prasowa trenera Deportivo Alavés]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[GŁOS KIBICA: Vinícius winny?]]></title>
-            <link>https://www.realmadryt.pl/news/154483-glos-kibica-vinicius-winny</link>
-            <pubDate>Sun, 29 Nov 2026 07:25:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[VAR wskazuje na brak kontraktu, a Real Madrid TV odpowiada inną powtórką [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/154484-var-wskazuje-na-brak-kontraktu-a-real-madrid-tv-odpowiada-inna-powtorka-video</link>
-            <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
-            <description><![CDATA[Wiele kontrowersji przy wyrzuceniu Anglika]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Żaden z piłkarzy Realu nie wypowiedział się po porażce z Alavés]]></title>
-            <link>https://www.realmadryt.pl/news/154474-zaden-z-pilkarzy-realu-nie-wypowiedzial-sie-po-porazce-z-alaves</link>
-            <pubDate>Sun, 29 Nov 2026 05:30:00 GMT</pubDate>
-            <description><![CDATA[Tradycja]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Dzisiejsze okładki]]></title>
-            <link>https://www.realmadryt.pl/news/154480-dzisiejsze-okladki</link>
-            <pubDate>Sun, 29 Nov 2026 00:53:00 GMT</pubDate>
-            <description><![CDATA[„Nagłe hamowanie”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mourinho: Nie przegraliśmy przez sędziego, przegraliśmy przez nas, czyli przeze mnie]]></title>
-            <link>https://www.realmadryt.pl/news/154479-mourinho-nie-przegralismy-przez-sedziego-przegralismy-przez-nas-czyli-przeze-mnie</link>
-            <pubDate>Sun, 29 Nov 2026 00:45:00 GMT</pubDate>
-            <description><![CDATA[Konferencja prasowa z udziałem trenera]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Nahuel Tenaglia MVP meczu Realu z Alavés]]></title>
-            <link>https://www.realmadryt.pl/news/154478-nahuel-tenaglia-mvp-meczu-realu-z-alaves</link>
-            <pubDate>Sun, 29 Nov 2026 00:19:00 GMT</pubDate>
-            <description><![CDATA[Wyróżnienie dla Argentyńczyka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Real Madryt 1:2 Deportivo Alavés [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/154477-real-madryt-1-2-deportivo-alaves-video</link>
-            <pubDate>Sun, 29 Nov 2026 00:04:00 GMT</pubDate>
-            <description><![CDATA[Skrót meczu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Ángel Pérez: Stworzyliśmy historię i zasłużyliśmy na to]]></title>
-            <link>https://www.realmadryt.pl/news/154476-angel-perez-stworzylismy-historie-i-zasluzylismy-na-to</link>
-            <pubDate>Sat, 28 Nov 2026 23:30:00 GMT</pubDate>
-            <description><![CDATA[Wypowiedzi strzelca gola]]></description>
         </item>
         
 </channel>
