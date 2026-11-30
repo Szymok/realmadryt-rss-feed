@@ -4,8 +4,57 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Mon, 30 Nov 2026 00:06:03 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:08:04 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Mourinho nie zamierza szukać winnych]]></title>
+            <link>https://www.realmadryt.pl/news/154507-mourinho-nie-zamierza-szukac-winnych</link>
+            <pubDate>Mon, 30 Nov 2026 08:52:00 GMT</pubDate>
+            <description><![CDATA[Portugalczyk nie zamierza karać ani publicznie krytykować graczy]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mateusz Święcicki dogłębnie zajął się Sprawą Negreiry [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/154499-mateusz-swiecicki-doglebnie-zajal-sie-sprawa-negreiry-video</link>
+            <pubDate>Mon, 30 Nov 2026 08:50:00 GMT</pubDate>
+            <description><![CDATA[Godzinny materiał polskiego dziennikarza]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[„Media społecznościowe sprawiły, że zbyt swobodnie obrażacie innych ludzi”]]></title>
+            <link>https://www.realmadryt.pl/news/154500-media-spolecznosciowe-sprawily-ze-zbyt-swobodnie-obrazacie-innych-ludzi</link>
+            <pubDate>Mon, 30 Nov 2026 08:20:00 GMT</pubDate>
+            <description><![CDATA[Przesłanie od Thibaut Courtois]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Część II: Dlaczego Chelsea Xabiego Alonso zawodzi?]]></title>
+            <link>https://www.realmadryt.pl/news/154498-czesc-ii-dlaczego-chelsea-xabiego-alonso-zawodzi</link>
+            <pubDate>Mon, 30 Nov 2026 07:55:00 GMT</pubDate>
+            <description><![CDATA[Porażki, kontuzje i niepokojące statystyki]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Czerwona kartka Bellinghama]]></title>
+            <link>https://www.realmadryt.pl/news/154504-glos-kibica-czerwona-kartka-bellinghama</link>
+            <pubDate>Mon, 30 Nov 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[„Poważny błąd Jorge Figueroi Vázqueza”]]></title>
+            <link>https://www.realmadryt.pl/news/154501-powazny-blad-jorge-figueroi-vazqueza</link>
+            <pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[Felieton Tomása Roncero]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[A Mourinho ostrzegał]]></title>
+            <link>https://www.realmadryt.pl/news/154497-a-mourinho-ostrzegal</link>
+            <pubDate>Mon, 30 Nov 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Piłkarze nie zareagowali na czas na uwagi trenera]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/154503-dzisiejsze-okladki</link>
@@ -39,55 +88,6 @@
             <link>https://www.realmadryt.pl/news/154494-bezbramkowy-remis-castilli</link>
             <pubDate>Sun, 29 Nov 2026 17:59:00 GMT</pubDate>
             <description><![CDATA[Podział punktów z Rayo Majadahonda]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Barcelona ucieka na sześć punktów]]></title>
-            <link>https://www.realmadryt.pl/news/154492-barcelona-ucieka-na-szesc-punktow</link>
-            <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
-            <description><![CDATA[Pewne zwycięstwo z Deportivo A Coruña]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[José Mourinho wytłumaczył zdjęcie Ardy Gülera i pozostawienie Viníciusa]]></title>
-            <link>https://www.realmadryt.pl/news/154491-jose-mourinho-wytlumaczyl-zdjecie-ardy-gulera-i-pozostawienie-viniciusa</link>
-            <pubDate>Sun, 29 Nov 2026 13:07:00 GMT</pubDate>
-            <description><![CDATA[Jak wyglądały statystyki dotyczące tej decyzji?]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[AS: Real ma opcję pierwokupu Nico Paza]]></title>
-            <link>https://www.realmadryt.pl/news/154490-as-real-ma-opcje-pierwokupu-nico-paza</link>
-            <pubDate>Sun, 29 Nov 2026 13:04:00 GMT</pubDate>
-            <description><![CDATA[Jak również opcję jego odkupu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oceny zawodników po meczu z Alavés]]></title>
-            <link>https://www.realmadryt.pl/news/154489-oceny-zawodnikow-po-meczu-z-alaves</link>
-            <pubDate>Sun, 29 Nov 2026 12:40:00 GMT</pubDate>
-            <description><![CDATA[Jak wspólnie oceniliśmy wczorajsze występy?]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Królewscy otrzymali dzień wolny]]></title>
-            <link>https://www.realmadryt.pl/news/154488-krolewscy-otrzymali-dzien-wolny</link>
-            <pubDate>Sun, 29 Nov 2026 12:31:00 GMT</pubDate>
-            <description><![CDATA[Kolejny mecz w środę]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Krótki wyjazd do przedostatniej drużyny w tabeli]]></title>
-            <link>https://www.realmadryt.pl/news/154487-krotki-wyjazd-do-przedostatniej-druzyny-w-tabeli</link>
-            <pubDate>Sun, 29 Nov 2026 10:46:00 GMT</pubDate>
-            <description><![CDATA[Castilla zagra z Rayo Majadahonda]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Bernabéu nadal gwiżdże na Viníciusa]]></title>
-            <link>https://www.realmadryt.pl/news/154486-bernabeu-nadal-gwizdze-na-viniciusa</link>
-            <pubDate>Sun, 29 Nov 2026 10:24:00 GMT</pubDate>
-            <description><![CDATA[Kibice wciąż nie ufają Brazylijczykowi]]></description>
         </item>
         
 </channel>
