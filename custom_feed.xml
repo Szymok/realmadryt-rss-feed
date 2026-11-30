@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 29 Nov 2026 18:03:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:06:03 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/154503-dzisiejsze-okladki</link>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Mourinho napiętnowany przez swoje błędy”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Bellingham został wyczytany jako ostatni przez spikera na Bernabéu [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/154502-bellingham-zostal-wyczytany-jako-ostatni-przez-spikera-na-bernabeu-video</link>
+            <pubDate>Sun, 29 Nov 2026 21:24:00 GMT</pubDate>
+            <description><![CDATA[Symboliczna zmiana przed meczem z Alavés]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Część I: Dlaczego Chelsea Xabiego Alonso zawodzi?]]></title>
+            <link>https://www.realmadryt.pl/news/154493-czesc-i-dlaczego-chelsea-xabiego-alonso-zawodzi</link>
+            <pubDate>Sun, 29 Nov 2026 19:56:00 GMT</pubDate>
+            <description><![CDATA[Porażki, kontuzje i niepokojące statystyki]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[„Jestem w 100% pewien, że był kontakt z moim kolanem”]]></title>
             <link>https://www.realmadryt.pl/news/154495-jestem-w-100-pewien-ze-byl-kontakt-z-moim-kolanem</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/154486-bernabeu-nadal-gwizdze-na-viniciusa</link>
             <pubDate>Sun, 29 Nov 2026 10:24:00 GMT</pubDate>
             <description><![CDATA[Kibice wciąż nie ufają Brazylijczykowi]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mourinho piątym trenerem z największą liczbą meczów w historii klubu]]></title>
-            <link>https://www.realmadryt.pl/news/154485-mourinho-piatym-trenerem-z-najwieksza-liczba-meczow-w-historii-klubu</link>
-            <pubDate>Sun, 29 Nov 2026 10:24:00 GMT</pubDate>
-            <description><![CDATA[Portugalczyk zrównał się z Beenhakkerem]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kartka z kalendarza: 30 listopada]]></title>
-            <link>https://www.realmadryt.pl/news/154482-kartka-z-kalendarza-30-listopada</link>
-            <pubDate>Sun, 29 Nov 2026 09:00:00 GMT</pubDate>
-            <description><![CDATA[Hat-trick Bale'a i wygrana z Monachijczykami]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Quique Sánchez Flores: Trzeba zachować w pamięci tę historyczną datę]]></title>
-            <link>https://www.realmadryt.pl/news/154481-quique-sanchez-flores-trzeba-zachowac-w-pamieci-te-historyczna-date</link>
-            <pubDate>Sun, 29 Nov 2026 08:15:00 GMT</pubDate>
-            <description><![CDATA[Konferencja prasowa trenera Deportivo Alavés]]></description>
         </item>
         
 </channel>
