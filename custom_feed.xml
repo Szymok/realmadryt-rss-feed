@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 04 Dec 2026 22:56:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:01:21 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/154650-dzisiejsze-okladki</link>
+            <pubDate>Sat, 05 Dec 2026 00:19:00 GMT</pubDate>
+            <description><![CDATA[„Endrick zostaje”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Tebas: Real Madryt stworzył kulturę wiktymizmu i egocentryzmu]]></title>
             <link>https://www.realmadryt.pl/news/154648-tebas-real-madryt-stworzyl-kulture-wiktymizmu-i-egocentryzmu</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/154637-alkad-avili-zapraszam-kibicow-realu-ktorzy-beda-chcieli-przyjechac-i-zobaczyc-porazke-swojego-klubu</link>
             <pubDate>Fri, 04 Dec 2026 16:10:00 GMT</pubDate>
             <description><![CDATA[„Jesteśmy przekonani, że awansujemy dalej”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[„Faworyzowanie Realu jest faktem równie rzeczywistym, co negatywnym”]]></title>
-            <link>https://www.realmadryt.pl/news/154636-faworyzowanie-realu-jest-faktem-rownie-rzeczywistym-co-negatywnym</link>
-            <pubDate>Fri, 04 Dec 2026 15:20:00 GMT</pubDate>
-            <description><![CDATA[Przekaz z serca Katalonii]]></description>
         </item>
         
 </channel>
