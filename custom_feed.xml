@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 05 Dec 2026 21:22:28 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:30:21 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/154677-dzisiejsze-okladki</link>
+            <pubDate>Sun, 06 Dec 2026 00:58:00 GMT</pubDate>
+            <description><![CDATA[„Zagrożenie z narożnika”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Courtois i Thiago spotkali się z kibicami]]></title>
             <link>https://www.realmadryt.pl/news/154672-courtois-i-thiago-spotkali-sie-z-kibicami</link>
@@ -21,10 +28,10 @@
         </item>
         
         <item>
-            <title><![CDATA[15. kolejka: Barcelona prowadzi z Celtą [NA ŻYWO]]]></title>
-            <link>https://www.realmadryt.pl/news/154666-15-kolejka-barcelona-prowadzi-z-celta-na-zywo</link>
+            <title><![CDATA[15. kolejka: Barcelona wygrała z Celtą]]></title>
+            <link>https://www.realmadryt.pl/news/154666-15-kolejka-barcelona-wygrala-z-celta</link>
             <pubDate>Sat, 05 Dec 2026 20:30:00 GMT</pubDate>
-            <description><![CDATA[Katalończycy chcą odskoczyć na 9 punktów]]></description>
+            <description><![CDATA[Katalończycy odskoczyli na 9 punktów]]></description>
         </item>
         
         <item>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/154649-jacobo-ramon-zmienil-przedstawicieli</link>
             <pubDate>Sat, 05 Dec 2026 14:15:00 GMT</pubDate>
             <description><![CDATA[Real uważnie monitoruje jego sytuację]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Bellingham przegrał batalię o… swoje imię]]></title>
-            <link>https://www.realmadryt.pl/news/154657-bellingham-przegral-batalie-o-swoje-imie</link>
-            <pubDate>Sat, 05 Dec 2026 13:24:00 GMT</pubDate>
-            <description><![CDATA[„Jude” nie tylko dla Anglika]]></description>
         </item>
         
 </channel>
