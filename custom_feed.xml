@@ -4,8 +4,36 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 06 Dec 2026 18:59:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:02:09 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/154709-dzisiejsze-okladki</link>
+            <pubDate>Mon, 07 Dec 2026 00:38:00 GMT</pubDate>
+            <description><![CDATA[„Co za szaleństwo!”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[15. kolejka: Szaleństwo na Metropolitano! Atlético przegrywa z Betisem 5:6!]]></title>
+            <link>https://www.realmadryt.pl/news/154708-15-kolejka-szalenstwo-na-metropolitano-atletico-przegrywa-z-betisem-5-6</link>
+            <pubDate>Sun, 06 Dec 2026 23:24:00 GMT</pubDate>
+            <description><![CDATA[Co za mecz!]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Vinícius znów nie potrafił pogodzić się ze zmianą [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/154704-vinicius-znow-nie-potrafil-pogodzic-sie-ze-zmiana-video</link>
+            <pubDate>Sun, 06 Dec 2026 22:20:00 GMT</pubDate>
+            <description><![CDATA[Déjà vu?]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Terzić: W dwóch ostatnich akcjach oni również mogli wygrać]]></title>
+            <link>https://www.realmadryt.pl/news/154700-terzic-w-dwoch-ostatnich-akcjach-oni-rowniez-mogli-wygrac</link>
+            <pubDate>Sun, 06 Dec 2026 21:59:00 GMT</pubDate>
+            <description><![CDATA[Trener Athleticu po remisie z Realem Madryt]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Piąty remis Arsenalu z rzędu przed starciem z Realem Madryt]]></title>
             <link>https://www.realmadryt.pl/news/154703-piaty-remis-arsenalu-z-rzedu-przed-starciem-z-realem-madryt</link>
@@ -60,34 +88,6 @@
             <link>https://www.realmadryt.pl/news/154693-ocen-pilkarzy-po-meczu-z-athletikiem</link>
             <pubDate>Sun, 06 Dec 2026 18:14:00 GMT</pubDate>
             <description><![CDATA[Zapraszamy do wspólnego wystawiania not]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Remis jak porażka]]></title>
-            <link>https://www.realmadryt.pl/news/154692-remis-jak-porazka</link>
-            <pubDate>Sun, 06 Dec 2026 16:05:00 GMT</pubDate>
-            <description><![CDATA[Osiem punktów straty do Barcelony]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[MARCA: Mbappé nie gra z powodu bólu w lewej nodze]]></title>
-            <link>https://www.realmadryt.pl/news/154691-marca-mbappe-nie-gra-z-powodu-bolu-w-lewej-nodze</link>
-            <pubDate>Sun, 06 Dec 2026 15:29:00 GMT</pubDate>
-            <description><![CDATA[Mourinho nie chciał podejmować ryzyka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Pedro Martínez: Trzeba dalej trwać w trybie przetrwania]]></title>
-            <link>https://www.realmadryt.pl/news/154690-pedro-martinez-trzeba-dalej-trwac-w-trybie-przetrwania</link>
-            <pubDate>Sun, 06 Dec 2026 15:28:00 GMT</pubDate>
-            <description><![CDATA[Konferencja prasowa po wygranej z Andorrą]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Premier League ujawnia pełne orzeczenie: City ukryło 830 milionów funtów finansowania od właściciela]]></title>
-            <link>https://www.realmadryt.pl/news/154689-premier-league-ujawnia-pelne-orzeczenie-city-ukrylo-830-milionow-funtow-finansowania-od-wlasciciela</link>
-            <pubDate>Sun, 06 Dec 2026 15:06:00 GMT</pubDate>
-            <description><![CDATA[Dokument ujawnia skalę procederu]]></description>
         </item>
         
 </channel>
