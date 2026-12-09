@@ -4,8 +4,36 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Tue, 08 Dec 2026 20:43:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:04:47 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Mourinho: Remis w Bilbao to wielki mecz, a nie wpadka]]></title>
+            <link>https://www.realmadryt.pl/news/154755-mourinho-remis-w-bilbao-to-wielki-mecz-a-nie-wpadka</link>
+            <pubDate>Wed, 09 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Zapis przedmeczowej konferencji z trenerem]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Arsenal – Real Madryt: Przewidywane składy]]></title>
+            <link>https://www.realmadryt.pl/news/154763-arsenal-real-madryt-przewidywane-sklady</link>
+            <pubDate>Wed, 09 Dec 2026 01:48:00 GMT</pubDate>
+            <description><![CDATA[Powrót jedenastki z Camp Nou?]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/154762-dzisiejsze-okladki</link>
+            <pubDate>Wed, 09 Dec 2026 00:40:00 GMT</pubDate>
+            <description><![CDATA[„Egzamin z angielskiego”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Pedro Martínez: To był mecz, w którym wynik czy też różnica punktów nie były sprawiedliwe]]></title>
+            <link>https://www.realmadryt.pl/news/154759-pedro-martinez-to-byl-mecz-w-ktorym-wynik-czy-tez-roznica-punktow-nie-byly-sprawiedliwe</link>
+            <pubDate>Tue, 08 Dec 2026 23:19:00 GMT</pubDate>
+            <description><![CDATA[Konferencja prasowa po wygranej z Leymą Coruña]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Bramkarze Realu Madryt trenowali wyjścia do wrzutek Arsenalu [VIDEO]]]></title>
             <link>https://www.realmadryt.pl/news/154757-bramkarze-realu-madryt-trenowali-wyjscia-do-wrzutek-arsenalu-video</link>
@@ -35,10 +63,10 @@
         </item>
         
         <item>
-            <title><![CDATA[Wtorkowe mecze Ligi Mistrzów: Barcelona podejmuje Manchester City [NA ŻYWO]]]></title>
-            <link>https://www.realmadryt.pl/news/154752-wtorkowe-mecze-ligi-mistrzow-barcelona-podejmuje-manchester-city-na-zywo</link>
+            <title><![CDATA[Wtorkowe mecze Ligi Mistrzów: Polacy wygrali z Bayernem, triumf Barcelony nad City i remis PSG]]></title>
+            <link>https://www.realmadryt.pl/news/154752-wtorkowe-mecze-ligi-mistrzow-polacy-wygrali-z-bayernem-triumf-barcelony-nad-city-i-remis-psg</link>
             <pubDate>Tue, 08 Dec 2026 19:30:00 GMT</pubDate>
-            <description><![CDATA[Obserwujemy rywali]]></description>
+            <description><![CDATA[Królewscy spadli na drugie miejsce]]></description>
         </item>
         
         <item>
@@ -60,34 +88,6 @@
             <link>https://www.realmadryt.pl/news/154749-mourinho-mbappe-i-departament-medyczny-musza-zdecydowac-czy-moze-zagrac</link>
             <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
             <description><![CDATA[Zapis relacji na żywo z konferencji prasowej]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Królewscy dotarli do Londynu]]></title>
-            <link>https://www.realmadryt.pl/news/154748-krolewscy-dotarli-do-londynu</link>
-            <pubDate>Tue, 08 Dec 2026 17:35:00 GMT</pubDate>
-            <description><![CDATA[Przygotowania do meczu z Arsenalem]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Arteta: To, czego José dokonał w krótkim czasie, jest spektakularne, widzisz drużynę i widzisz pomysł]]></title>
-            <link>https://www.realmadryt.pl/news/154747-arteta-to-czego-jose-dokonal-w-krotkim-czasie-jest-spektakularne-widzisz-druzyne-i-widzisz-pomysl</link>
-            <pubDate>Tue, 08 Dec 2026 16:11:00 GMT</pubDate>
-            <description><![CDATA[„Nie wyciągniesz ode mnie słów o Viníciusie”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kadra na Arsenal]]></title>
-            <link>https://www.realmadryt.pl/news/154742-kadra-na-arsenal</link>
-            <pubDate>Tue, 08 Dec 2026 14:58:00 GMT</pubDate>
-            <description><![CDATA[Konaté i Mbappé lecą do Londynu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[COPE: Posada Mourinho nie jest zagrożona, Florentino w pełni mu ufa]]></title>
-            <link>https://www.realmadryt.pl/news/154744-cope-posada-mourinho-nie-jest-zagrozona-florentino-w-pelni-mu-ufa</link>
-            <pubDate>Tue, 08 Dec 2026 14:46:00 GMT</pubDate>
-            <description><![CDATA[Portugalczyk może spać spokojnie]]></description>
         </item>
         
 </channel>
