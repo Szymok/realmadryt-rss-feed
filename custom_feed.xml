@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Thu, 17 Dec 2026 00:06:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:44:42 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Real Ávila – Real Madryt: Przewidywane składy]]></title>
+            <link>https://www.realmadryt.pl/news/154984-real-avila-real-madryt-przewidywane-sklady</link>
+            <pubDate>Thu, 17 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Dziesięć zmian w składzie?]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/154988-dzisiejsze-okladki</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/154972-mourinho-ten-kto-zdradza-grupe-dostaje-u-mnie-krzyz-i-to-ciezki-krzyz</link>
             <pubDate>Wed, 16 Dec 2026 16:25:00 GMT</pubDate>
             <description><![CDATA[Zapis przedmeczowej konferencji z trenerem]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kwadrans ostatniego treningu przed Realem Ávila [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/154971-kwadrans-ostatniego-treningu-przed-realem-avila-video</link>
-            <pubDate>Wed, 16 Dec 2026 15:35:00 GMT</pubDate>
-            <description><![CDATA[Kto jest gotowy do gry?]]></description>
         </item>
         
 </channel>
