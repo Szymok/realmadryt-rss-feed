@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Wed, 16 Dec 2026 18:13:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:06:22 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/154988-dzisiejsze-okladki</link>
+            <pubDate>Thu, 17 Dec 2026 00:39:00 GMT</pubDate>
+            <description><![CDATA[„Mou podchodzi do tego na poważnie”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Liga Mistrzyń: Królewskie zrobiły swoje, ale zawiodła… Barcelona [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/154986-liga-mistrzyn-krolewskie-zrobily-swoje-ale-zawiodla-barcelona-video</link>
+            <pubDate>Wed, 16 Dec 2026 23:24:00 GMT</pubDate>
+            <description><![CDATA[Piłkarki poza pierwszą czwórką]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Oficjalny komunikat Realu Madryt ws. nowego prezesa Włoskiej Federacji Piłkarskiej]]></title>
+            <link>https://www.realmadryt.pl/news/154980-oficjalny-komunikat-realu-madryt-ws-nowego-prezesa-wloskiej-federacji-pilkarskiej</link>
+            <pubDate>Wed, 16 Dec 2026 20:45:00 GMT</pubDate>
+            <description><![CDATA[Klub gratulacje zwycięzcy]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[AS: Real Madryt ma coraz więcej sojuszników w walce z Tebasem]]></title>
             <link>https://www.realmadryt.pl/news/154961-as-real-madryt-ma-coraz-wiecej-sojusznikow-w-walce-z-tebasem</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/154971-kwadrans-ostatniego-treningu-przed-realem-avila-video</link>
             <pubDate>Wed, 16 Dec 2026 15:35:00 GMT</pubDate>
             <description><![CDATA[Kto jest gotowy do gry?]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mourinho: Jeśli agent Endricka zapewni mu spokój psychiczny, być może będzie grał więcej]]></title>
-            <link>https://www.realmadryt.pl/news/154970-mourinho-jesli-agent-endricka-zapewni-mu-spokoj-psychiczny-byc-moze-bedzie-gral-wiecej</link>
-            <pubDate>Wed, 16 Dec 2026 14:50:00 GMT</pubDate>
-            <description><![CDATA[Trener rozmawiał z dziennikarzami]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Manuel Jesús Orellana Cid na mecz z Realem Ávila]]></title>
-            <link>https://www.realmadryt.pl/news/154968-manuel-jesus-orellana-cid-na-mecz-z-realem-avila</link>
-            <pubDate>Wed, 16 Dec 2026 13:58:00 GMT</pubDate>
-            <description><![CDATA[Jedyny taki mecz w całym sezonie]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Terminarz 19. kolejki La Ligi]]></title>
-            <link>https://www.realmadryt.pl/news/154967-terminarz-19-kolejki-la-ligi</link>
-            <pubDate>Wed, 16 Dec 2026 12:48:00 GMT</pubDate>
-            <description><![CDATA[Kolejny mecz o 21:00]]></description>
         </item>
         
 </channel>
