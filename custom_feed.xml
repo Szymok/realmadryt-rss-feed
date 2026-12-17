@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Thu, 17 Dec 2026 17:33:47 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:29:44 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Real Ávila – Real Madryt [NA ŻYWO]]]></title>
+            <link>https://www.realmadryt.pl/news/155007-real-avila-real-madryt-na-zywo</link>
+            <pubDate>Thu, 17 Dec 2026 20:50:00 GMT</pubDate>
+            <description><![CDATA[Trwa mecz 1/16 finału Pucharu Króla]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Real Ávila – Real Madryt: Znamy składy!]]></title>
+            <link>https://www.realmadryt.pl/news/155004-real-avila-real-madryt-znamy-sklady</link>
+            <pubDate>Thu, 17 Dec 2026 19:49:00 GMT</pubDate>
+            <description><![CDATA[Wiemy, kto powalczy o awans w Pucharze Króla]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Nick Smith Jr. wyczerpuje cierpliwość]]></title>
+            <link>https://www.realmadryt.pl/news/155005-nick-smith-jr-wyczerpuje-cierpliwosc</link>
+            <pubDate>Thu, 17 Dec 2026 19:14:00 GMT</pubDate>
+            <description><![CDATA[Amerykanin ciągle nie odpalił]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[MARCA: Haaland chce grać w Hiszpanii, ale Mbappé zamyka mu drzwi do Realu Madryt]]></title>
             <link>https://www.realmadryt.pl/news/155003-marca-haaland-chce-grac-w-hiszpanii-ale-mbappe-zamyka-mu-drzwi-do-realu-madryt</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/154996-oficjalnie-asencio-przeszedl-operacje-kosci-piszczelowej</link>
             <pubDate>Thu, 17 Dec 2026 15:05:00 GMT</pubDate>
             <description><![CDATA[Komunikat klubu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Królewscy dojechali do Ávili]]></title>
-            <link>https://www.realmadryt.pl/news/154995-krolewscy-dojechali-do-avili</link>
-            <pubDate>Thu, 17 Dec 2026 14:44:00 GMT</pubDate>
-            <description><![CDATA[W oczekiwaniu na wieczorny mecz]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[MARCA: Real Madryt chciał zatrzymać proces przemian w Eurolidze]]></title>
-            <link>https://www.realmadryt.pl/news/154982-marca-real-madryt-chcial-zatrzymac-proces-przemian-w-eurolidze</link>
-            <pubDate>Thu, 17 Dec 2026 14:31:00 GMT</pubDate>
-            <description><![CDATA[Królewscy mieli podważyć prawne aspekty przemiany we franczyzy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[COPE: Asencio z nawrotem złamania zmęczeniowego, wypada do lutego]]></title>
-            <link>https://www.realmadryt.pl/news/154994-cope-asencio-z-nawrotem-zlamania-zmeczeniowego-wypada-do-lutego</link>
-            <pubDate>Thu, 17 Dec 2026 14:17:00 GMT</pubDate>
-            <description><![CDATA[Hiszpan w tym sezonie jeszcze nie zagrał]]></description>
         </item>
         
 </channel>
