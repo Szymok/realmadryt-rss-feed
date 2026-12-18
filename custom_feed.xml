@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:53:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:28:23 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dwa lata bez zdobytego trofeum]]></title>
+            <link>https://www.realmadryt.pl/news/155044-dwa-lata-bez-zdobytego-trofeum</link>
+            <pubDate>Fri, 18 Dec 2026 20:34:00 GMT</pubDate>
+            <description><![CDATA[W gablocie Realu już długo bez zmian]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Komunikat Realu Ávila: „Dziękujemy Realowi Madryt za życzliwość, gotowość do pomocy, sportową postawę i szacunek”]]></title>
+            <link>https://www.realmadryt.pl/news/155043-komunikat-realu-avila-dziekujemy-realowi-madryt-za-zyczliwosc-gotowosc-do-pomocy-sportowa-postawe-i-szacunek</link>
+            <pubDate>Fri, 18 Dec 2026 19:48:00 GMT</pubDate>
+            <description><![CDATA[Rywale podsumowali wizytę Królewskich w oficjalnym komunikacie]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Jak wyglądała szatnia Realu Madryt na stadionie czwartoligowca? [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/155042-jak-wygladala-szatnia-realu-madryt-na-stadionie-czwartoligowca-video</link>
+            <pubDate>Fri, 18 Dec 2026 19:02:00 GMT</pubDate>
+            <description><![CDATA[Kulisy pobytu Królewskich w Ávili]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dumfries ustawia się za plecami Valverde]]></title>
             <link>https://www.realmadryt.pl/news/155041-dumfries-ustawia-sie-za-plecami-valverde</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/155033-the-athletic-real-madryt-jest-zaskoczony-i-rozczarowany-slowami-endricka</link>
             <pubDate>Fri, 18 Dec 2026 14:48:00 GMT</pubDate>
             <description><![CDATA[„Mourinho ani trochę się to nie spodobało”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[W 1/8 finału Pucharu Króla z trzecioligową Europą z Barcelony!]]></title>
-            <link>https://www.realmadryt.pl/news/155031-w-1-8-finalu-pucharu-krola-z-trzecioligowa-europa-z-barcelony</link>
-            <pubDate>Fri, 18 Dec 2026 12:40:00 GMT</pubDate>
-            <description><![CDATA[Królewscy poznali rywala]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Endrick idzie śladami Robinho, Higuaína, Kaki i Kovačicia]]></title>
-            <link>https://www.realmadryt.pl/news/155029-endrick-idzie-sladami-robinho-higuaina-kaki-i-kovacicia</link>
-            <pubDate>Fri, 18 Dec 2026 12:20:00 GMT</pubDate>
-            <description><![CDATA[W przeszłości inni też chcieli odejść]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oceny zawodników po meczu z Realem Ávila]]></title>
-            <link>https://www.realmadryt.pl/news/155030-oceny-zawodnikow-po-meczu-z-realem-avila</link>
-            <pubDate>Fri, 18 Dec 2026 12:11:00 GMT</pubDate>
-            <description><![CDATA[Jak wspólnie oceniliśmy wczorajsze występy?]]></description>
         </item>
         
 </channel>
