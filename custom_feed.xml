@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 18 Dec 2026 00:54:51 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:04:45 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Hasła Endricka o odejściu pod autokarem to „ustawka” czy emocjonalny ruch samego gracza?]]></title>
+            <link>https://www.realmadryt.pl/news/155021-hasla-endricka-o-odejsciu-pod-autokarem-to-ustawka-czy-emocjonalny-ruch-samego-gracza</link>
+            <pubDate>Fri, 18 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[Brazylijczyk wyszedł do mediów bez pozwolenia klubu]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[AS: Real Madryt niewzruszony słowami Endricka, drzwi do odejścia są zamknięte]]></title>
+            <link>https://www.realmadryt.pl/news/155022-as-real-madryt-niewzruszony-slowami-endricka-drzwi-do-odejscia-sa-zamkniete</link>
+            <pubDate>Fri, 18 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Klub wskazuje na decyzję José Mourinho]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155020-dzisiejsze-okladki</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155009-ocen-pilkarzy-po-meczu-z-realem-avila</link>
             <pubDate>Thu, 17 Dec 2026 22:54:00 GMT</pubDate>
             <description><![CDATA[Zapraszamy do wspólnego wystawiania not]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Bez śladu]]></title>
-            <link>https://www.realmadryt.pl/news/155007-bez-sladu</link>
-            <pubDate>Thu, 17 Dec 2026 20:50:00 GMT</pubDate>
-            <description><![CDATA[Real w 1/8 finału Pucharu Króla]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Real Ávila – Real Madryt: Znamy składy!]]></title>
-            <link>https://www.realmadryt.pl/news/155004-real-avila-real-madryt-znamy-sklady</link>
-            <pubDate>Thu, 17 Dec 2026 19:49:00 GMT</pubDate>
-            <description><![CDATA[Wiemy, kto powalczy o awans w Pucharze Króla]]></description>
         </item>
         
 </channel>
