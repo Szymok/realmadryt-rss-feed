@@ -4,13 +4,83 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Thu, 17 Dec 2026 21:29:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:54:51 GMT</lastBuildDate>
     
         <item>
-            <title><![CDATA[Real Ávila – Real Madryt [NA ŻYWO]]]></title>
-            <link>https://www.realmadryt.pl/news/155007-real-avila-real-madryt-na-zywo</link>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155020-dzisiejsze-okladki</link>
+            <pubDate>Fri, 18 Dec 2026 00:39:00 GMT</pubDate>
+            <description><![CDATA[„Chcę odejść”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Pedro Martínez: To był ekstremalnie trudny mecz]]></title>
+            <link>https://www.realmadryt.pl/news/155019-pedro-martinez-to-byl-ekstremalnie-trudny-mecz</link>
+            <pubDate>Fri, 18 Dec 2026 00:27:00 GMT</pubDate>
+            <description><![CDATA[Wypowiedzi trenera po zwycięstwie z Valencią]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Dzisiaj losowanie 1/8 finału Pucharu Króla, Królewscy trafią na trzecioligowca lub drugoligowca]]></title>
+            <link>https://www.realmadryt.pl/news/155016-dzisiaj-losowanie-1-8-finalu-pucharu-krola-krolewscy-trafia-na-trzecioligowca-lub-drugoligowca</link>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Ten mecz odbędzie się w styczniu]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Endrick: Chcę odejść]]></title>
+            <link>https://www.realmadryt.pl/news/155017-endrick-chce-odejsc</link>
+            <pubDate>Thu, 17 Dec 2026 23:51:00 GMT</pubDate>
+            <description><![CDATA[Brazylijczyk z jasnym przesłaniem do dziennikarzy]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Real Ávila 1:3 Real Madryt [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/155013-real-avila-1-3-real-madryt-video</link>
+            <pubDate>Thu, 17 Dec 2026 23:35:00 GMT</pubDate>
+            <description><![CDATA[Skrót meczu]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Manel Menéndez: Praca drużyny była imponująca i zasługuje na ogromne uznanie]]></title>
+            <link>https://www.realmadryt.pl/news/155012-manel-menendez-praca-druzyny-byla-imponujaca-i-zasluguje-na-ogromne-uznanie</link>
+            <pubDate>Thu, 17 Dec 2026 23:26:00 GMT</pubDate>
+            <description><![CDATA[Trener Ávili po meczu z Królewskimi]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mourinho: Piłkarze zrobili wszystko, o co ich prosiłem]]></title>
+            <link>https://www.realmadryt.pl/news/155011-mourinho-pilkarze-zrobili-wszystko-o-co-ich-prosilem</link>
+            <pubDate>Thu, 17 Dec 2026 23:24:00 GMT</pubDate>
+            <description><![CDATA[Zapis pomeczowej konferencji prasowej]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Ważna wygrana z Valencią]]></title>
+            <link>https://www.realmadryt.pl/news/155014-wazna-wygrana-z-valencia</link>
+            <pubDate>Thu, 17 Dec 2026 23:20:00 GMT</pubDate>
+            <description><![CDATA[Koszykarze wyciągnęli wnioski z wtorkowej porażki]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Darius: Rywalizowaliśmy z Realem przez całe spotkanie]]></title>
+            <link>https://www.realmadryt.pl/news/155010-darius-rywalizowalismy-z-realem-przez-cale-spotkanie</link>
+            <pubDate>Thu, 17 Dec 2026 23:04:00 GMT</pubDate>
+            <description><![CDATA[Pierwsze wypowiedzi z murawy]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Oceń piłkarzy po meczu z Realem Ávila]]></title>
+            <link>https://www.realmadryt.pl/news/155009-ocen-pilkarzy-po-meczu-z-realem-avila</link>
+            <pubDate>Thu, 17 Dec 2026 22:54:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do wspólnego wystawiania not]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Bez śladu]]></title>
+            <link>https://www.realmadryt.pl/news/155007-bez-sladu</link>
             <pubDate>Thu, 17 Dec 2026 20:50:00 GMT</pubDate>
-            <description><![CDATA[Trwa mecz 1/16 finału Pucharu Króla]]></description>
+            <description><![CDATA[Real w 1/8 finału Pucharu Króla]]></description>
         </item>
         
         <item>
@@ -18,76 +88,6 @@
             <link>https://www.realmadryt.pl/news/155004-real-avila-real-madryt-znamy-sklady</link>
             <pubDate>Thu, 17 Dec 2026 19:49:00 GMT</pubDate>
             <description><![CDATA[Wiemy, kto powalczy o awans w Pucharze Króla]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Nick Smith Jr. wyczerpuje cierpliwość]]></title>
-            <link>https://www.realmadryt.pl/news/155005-nick-smith-jr-wyczerpuje-cierpliwosc</link>
-            <pubDate>Thu, 17 Dec 2026 19:14:00 GMT</pubDate>
-            <description><![CDATA[Amerykanin ciągle nie odpalił]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[MARCA: Haaland chce grać w Hiszpanii, ale Mbappé zamyka mu drzwi do Realu Madryt]]></title>
-            <link>https://www.realmadryt.pl/news/155003-marca-haaland-chce-grac-w-hiszpanii-ale-mbappe-zamyka-mu-drzwi-do-realu-madryt</link>
-            <pubDate>Thu, 17 Dec 2026 18:21:00 GMT</pubDate>
-            <description><![CDATA[Zdaniem dziennika szanse na transfer są niewielkie]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Asencio: Podniosę się za każdym razem, by znów założyć tę koszulkę, którą tak bardzo kocham]]></title>
-            <link>https://www.realmadryt.pl/news/155002-asencio-podniose-sie-za-kazdym-razem-by-znow-zalozyc-te-koszulke-ktora-tak-bardzo-kocham</link>
-            <pubDate>Thu, 17 Dec 2026 18:17:00 GMT</pubDate>
-            <description><![CDATA[Przesłanie od wychowanka po operacji]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[AS: Mourinho da piłkarzom dziewięć dni wolnego na święta]]></title>
-            <link>https://www.realmadryt.pl/news/154991-as-mourinho-da-pilkarzom-dziewiec-dni-wolnego-na-swieta</link>
-            <pubDate>Thu, 17 Dec 2026 17:58:00 GMT</pubDate>
-            <description><![CDATA[Piłkarze mogą liczyć na mały urlop]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[RMC Sport: Olise nadal nie odpowiedział na ofertę nowego kontraktu od Bayernu]]></title>
-            <link>https://www.realmadryt.pl/news/155001-rmc-sport-olise-nadal-nie-odpowiedzial-na-oferte-nowego-kontraktu-od-bayernu</link>
-            <pubDate>Thu, 17 Dec 2026 17:03:00 GMT</pubDate>
-            <description><![CDATA[Francuz wciąż jest na radarze Realu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Rządowa Rada Sportu odpowiada na oskarżenia Tebasa]]></title>
-            <link>https://www.realmadryt.pl/news/155000-rzadowa-rada-sportu-odpowiada-na-oskarzenia-tebasa</link>
-            <pubDate>Thu, 17 Dec 2026 16:43:00 GMT</pubDate>
-            <description><![CDATA[Prezes La Ligi sugeruje, że organ działa na zlecenie prezesa Realu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Niepowołani zawodnicy odbyli dodatkowy trening w Valdebebas]]></title>
-            <link>https://www.realmadryt.pl/news/154999-niepowolani-zawodnicy-odbyli-dodatkowy-trening-w-valdebebas</link>
-            <pubDate>Thu, 17 Dec 2026 16:22:00 GMT</pubDate>
-            <description><![CDATA[Zajęcia dla 7 piłkarzy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mou uszczęśliwił chłopaka, który jeszcze niedawno rozładowywał ciężarówki]]></title>
-            <link>https://www.realmadryt.pl/news/154998-mou-uszczesliwil-chlopaka-ktory-jeszcze-niedawno-rozladowywal-ciezarowki</link>
-            <pubDate>Thu, 17 Dec 2026 16:06:00 GMT</pubDate>
-            <description><![CDATA[Naasei jest z Królewskimi w Ávili]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Rüdiger i Dumfries spotkali się z kibicami]]></title>
-            <link>https://www.realmadryt.pl/news/154997-rudiger-i-dumfries-spotkali-sie-z-kibicami</link>
-            <pubDate>Thu, 17 Dec 2026 15:14:00 GMT</pubDate>
-            <description><![CDATA[Wydarzenie w hotelu Ávila Golf]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oficjalnie: Asencio przeszedł operację kości piszczelowej]]></title>
-            <link>https://www.realmadryt.pl/news/154996-oficjalnie-asencio-przeszedl-operacje-kosci-piszczelowej</link>
-            <pubDate>Thu, 17 Dec 2026 15:05:00 GMT</pubDate>
-            <description><![CDATA[Komunikat klubu]]></description>
         </item>
         
 </channel>
