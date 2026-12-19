@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:17:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:58:27 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[O Globo: Ancelotti rozważa odejście z reprezentacji Brazylii]]></title>
+            <link>https://www.realmadryt.pl/news/155064-o-globo-ancelotti-rozwaza-odejscie-z-reprezentacji-brazylii</link>
+            <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[Nie jest pewne, czy Włoch poprowadzi Canarinhos podczas marcowego zgrupowania]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Lucas Vázquez: Mało kto wytrzymałby taką nagonkę medialną, jaką wytrzymał Vinícius]]></title>
+            <link>https://www.realmadryt.pl/news/155062-lucas-vazquez-malo-kto-wytrzymalby-taka-nagonke-medialna-jaka-wytrzymal-vinicius</link>
+            <pubDate>Sat, 19 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[„Odszedłem z Realu Madryt, ale Real Madryt nigdy mnie nie opuści”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Kadra na Deportivo A Coruña]]></title>
+            <link>https://www.realmadryt.pl/news/155061-kadra-na-deportivo-a-coruna</link>
+            <pubDate>Sat, 19 Dec 2026 14:10:00 GMT</pubDate>
+            <description><![CDATA[Na liście brakuje trzech graczy]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Telewizyjny terminarz 17. kolejki La Ligi]]></title>
+            <link>https://www.realmadryt.pl/news/155058-telewizyjny-terminarz-17-kolejki-la-ligi</link>
+            <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
+            <description><![CDATA[Dwa kanały, dwie pary komentatorów]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Ostatni trening przed Deportivo A Coruña]]></title>
+            <link>https://www.realmadryt.pl/news/155060-ostatni-trening-przed-deportivo-a-coruna</link>
+            <pubDate>Sat, 19 Dec 2026 12:23:00 GMT</pubDate>
+            <description><![CDATA[Królewscy zakończyli przygotowania do meczu]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Mourinho: W sprawie Endricka przeszkadza mi to, że wypowiadają się ci, którzy nie powinni tego robić]]></title>
             <link>https://www.realmadryt.pl/news/155059-mourinho-w-sprawie-endricka-przeszkadza-mi-to-ze-wypowiadaja-sie-ci-ktorzy-nie-powinni-tego-robic</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155051-ancelotti-juz-poltora-roku-temu-mowil-ws-endricka-ze-trzeba-possac-lawke</link>
             <pubDate>Sat, 19 Dec 2026 09:30:00 GMT</pubDate>
             <description><![CDATA[Wiele osób porównuje Brazylijczyka do rozwoju Ardy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Ikoniczna piętka Gutiego rozpoczęła dobrą passę Realu na Riazor]]></title>
-            <link>https://www.realmadryt.pl/news/155036-ikoniczna-pietka-gutiego-rozpoczela-dobra-passe-realu-na-riazor</link>
-            <pubDate>Sat, 19 Dec 2026 08:55:00 GMT</pubDate>
-            <description><![CDATA[Wyniki ostatnich wyjazdowych pojedynków z Deportivo]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[AS: Milan nie pójdzie na wojnę z Realem Madryt o Endricka]]></title>
-            <link>https://www.realmadryt.pl/news/155053-as-milan-nie-pojdzie-na-wojne-z-realem-madryt-o-endricka</link>
-            <pubDate>Sat, 19 Dec 2026 08:37:00 GMT</pubDate>
-            <description><![CDATA[Klub przekazał piłkarzowi, że nie zgodzi się na transfer]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Fede: Będziemy walczyć o wszystkie trofea]]></title>
-            <link>https://www.realmadryt.pl/news/155046-fede-bedziemy-walczyc-o-wszystkie-trofea</link>
-            <pubDate>Sat, 19 Dec 2026 08:25:00 GMT</pubDate>
-            <description><![CDATA[Przekaz od kapitana przed ostatnim meczem w tym roku]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Cañizares: Kiedyś agent wymagał od ciebie lepszej gry, dzisiaj bez przerwy mówi o transferze]]></title>
-            <link>https://www.realmadryt.pl/news/155047-canizares-kiedys-agent-wymagal-od-ciebie-lepszej-gry-dzisiaj-bez-przerwy-mowi-o-transferze</link>
-            <pubDate>Sat, 19 Dec 2026 07:50:00 GMT</pubDate>
-            <description><![CDATA[Legendarny bramkarz o sytuacji Endricka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[GŁOS KIBICA: Dwa lata bez trofeów]]></title>
-            <link>https://www.realmadryt.pl/news/155050-glos-kibica-dwa-lata-bez-trofeow</link>
-            <pubDate>Sat, 19 Dec 2026 07:25:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
         </item>
         
 </channel>
