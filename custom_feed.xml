@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 19 Dec 2026 00:48:43 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:51:46 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[ABC: Niektórzy w Realu byliby otwarci na sprzedaż Endricka, ale na razie nie dostali za niego żadnej oferty]]></title>
+            <link>https://www.realmadryt.pl/news/155048-abc-niektorzy-w-realu-byliby-otwarci-na-sprzedaz-endricka-ale-na-razie-nie-dostali-za-niego-zadnej-oferty</link>
+            <pubDate>Sat, 19 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[80 milionów to na razie tylko medialne doniesienia?]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155049-dzisiejsze-okladki</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155034-quagliata-remis-w-ciemno-nie-ja-zawsze-gram-o-zwyciestwo</link>
             <pubDate>Fri, 18 Dec 2026 15:37:00 GMT</pubDate>
             <description><![CDATA[„Mbappé jest nie do zatrzymania, zarówno na PlayStation, jak i w rzeczywistości”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[W play-offach Ligi Mistrzyń z Romą]]></title>
-            <link>https://www.realmadryt.pl/news/155032-w-play-offach-ligi-mistrzyn-z-roma</link>
-            <pubDate>Fri, 18 Dec 2026 14:49:00 GMT</pubDate>
-            <description><![CDATA[W ćwierćfinale możliwe spotkania z Chelsea]]></description>
         </item>
         
 </channel>
