@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:28:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:48:43 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155049-dzisiejsze-okladki</link>
+            <pubDate>Sat, 19 Dec 2026 00:43:00 GMT</pubDate>
+            <description><![CDATA[„Wolą Endricka od pieniędzy”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dwa lata bez zdobytego trofeum]]></title>
             <link>https://www.realmadryt.pl/news/155044-dwa-lata-bez-zdobytego-trofeum</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155032-w-play-offach-ligi-mistrzyn-z-roma</link>
             <pubDate>Fri, 18 Dec 2026 14:49:00 GMT</pubDate>
             <description><![CDATA[W ćwierćfinale możliwe spotkania z Chelsea]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[The Athletic: Real Madryt jest zaskoczony i rozczarowany słowami Endricka]]></title>
-            <link>https://www.realmadryt.pl/news/155033-the-athletic-real-madryt-jest-zaskoczony-i-rozczarowany-slowami-endricka</link>
-            <pubDate>Fri, 18 Dec 2026 14:48:00 GMT</pubDate>
-            <description><![CDATA[„Mourinho ani trochę się to nie spodobało”]]></description>
         </item>
         
 </channel>
