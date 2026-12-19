@@ -4,13 +4,20 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 19 Dec 2026 19:34:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:32:16 GMT</lastBuildDate>
     
         <item>
-            <title><![CDATA[Barcelona podejmuje Real Sociedad [NA ŻYWO]]]></title>
-            <link>https://www.realmadryt.pl/news/155072-barcelona-podejmuje-real-sociedad-na-zywo</link>
+            <title><![CDATA[Królewskie z awansem w Pucharze Królowej, Wieczerzak z pierwszym powołaniem]]></title>
+            <link>https://www.realmadryt.pl/news/155073-krolewskie-z-awansem-w-pucharze-krolowej-wieczerzak-z-pierwszym-powolaniem</link>
+            <pubDate>Sat, 19 Dec 2026 21:28:00 GMT</pubDate>
+            <description><![CDATA[Polka spędziła mecz na ławce]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[17. kolejka: Barça rozbija kolejnego rywala]]></title>
+            <link>https://www.realmadryt.pl/news/155072-17-kolejka-barca-rozbija-kolejnego-rywala</link>
             <pubDate>Sat, 19 Dec 2026 20:30:00 GMT</pubDate>
-            <description><![CDATA[Katalończycy znów mogą odskoczyć na 11 punktów]]></description>
+            <description><![CDATA[I ponownie powiększa przewagę do 11 punktów]]></description>
         </item>
         
         <item>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155059-mourinho-w-sprawie-endricka-przeszkadza-mi-to-ze-wypowiadaja-sie-ci-ktorzy-nie-powinni-tego-robic</link>
             <pubDate>Sat, 19 Dec 2026 11:34:00 GMT</pubDate>
             <description><![CDATA[Zapis przedmeczowej konferencji z trenerem]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Co obejrzeć w weekend poza meczem Realu Madryt?]]></title>
-            <link>https://www.realmadryt.pl/news/155057-co-obejrzec-w-weekend-poza-meczem-realu-madryt</link>
-            <pubDate>Sat, 19 Dec 2026 11:06:00 GMT</pubDate>
-            <description><![CDATA[Luka Modrić kontra Nico Paz]]></description>
         </item>
         
 </channel>
