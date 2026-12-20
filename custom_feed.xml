@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 20 Dec 2026 17:37:45 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 20:43:33 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Koszykarze umocnili się na pozycji lidera]]></title>
+            <link>https://www.realmadryt.pl/news/155096-koszykarze-umocnili-sie-na-pozycji-lidera</link>
+            <pubDate>Sun, 20 Dec 2026 21:17:00 GMT</pubDate>
+            <description><![CDATA[Wyjazdowe zwycięstwo z Saragossą]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Deportivo A Coruña – Real Madryt [NA ŻYWO]]]></title>
+            <link>https://www.realmadryt.pl/news/155095-deportivo-a-coruna-real-madryt-na-zywo</link>
+            <pubDate>Sun, 20 Dec 2026 20:50:00 GMT</pubDate>
+            <description><![CDATA[Trwa mecz na Riazor]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Deportivo A Coruña – Real Madryt: Znamy składy!]]></title>
+            <link>https://www.realmadryt.pl/news/155094-deportivo-a-coruna-real-madryt-znamy-sklady</link>
+            <pubDate>Sun, 20 Dec 2026 19:44:00 GMT</pubDate>
+            <description><![CDATA[Wiemy, na kogo postawił Mourinho]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Zwycięstwo Castilli na zakończenie roku [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/155093-zwyciestwo-castilli-na-zakonczenie-roku-video</link>
+            <pubDate>Sun, 20 Dec 2026 19:09:00 GMT</pubDate>
+            <description><![CDATA[Królewscy pokonali Huescę]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mbappé najlepszym strzelcem XXI wieku przed ukończeniem 28 lat]]></title>
+            <link>https://www.realmadryt.pl/news/155092-mbappe-najlepszym-strzelcem-xxi-wieku-przed-ukonczeniem-28-lat</link>
+            <pubDate>Sun, 20 Dec 2026 18:54:00 GMT</pubDate>
+            <description><![CDATA[Kylian wyprzedził Messiego o jednego gola]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Cafú: Słowa Endricka? Młodym chłopakom potrzeba cierpliwości i spokoju]]></title>
             <link>https://www.realmadryt.pl/news/155090-cafu-slowa-endricka-mlodym-chlopakom-potrzeba-cierpliwosci-i-spokoju</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155089-krolewscy-sa-juz-w-a-coruni</link>
             <pubDate>Sun, 20 Dec 2026 13:16:00 GMT</pubDate>
             <description><![CDATA[Ekipa na miejscu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Koszykarze zagrają z Saragossą]]></title>
-            <link>https://www.realmadryt.pl/news/155086-koszykarze-zagraja-z-saragossa</link>
-            <pubDate>Sun, 20 Dec 2026 13:00:00 GMT</pubDate>
-            <description><![CDATA[13. kolejka Ligi Endesa]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[„Endrick zaczyna już zakładać, że zostanie w Realu Madryt do końca sezonu”]]></title>
-            <link>https://www.realmadryt.pl/news/155088-endrick-zaczyna-juz-zakladac-ze-zostanie-w-realu-madryt-do-konca-sezonu</link>
-            <pubDate>Sun, 20 Dec 2026 12:15:00 GMT</pubDate>
-            <description><![CDATA[Jorge Picón o sytuacji Brazylijczyka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Makaay: Mbappé to fenomen, ale to nie jest typowa dziewiątka]]></title>
-            <link>https://www.realmadryt.pl/news/155071-makaay-mbappe-to-fenomen-ale-to-nie-jest-typowa-dziewiatka</link>
-            <pubDate>Sun, 20 Dec 2026 12:10:00 GMT</pubDate>
-            <description><![CDATA[Wywiad z byłym legendarnym napastnikiem Deportivo]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[The Objective: Negreira był jednym z trzech ludzi, którzy wyznaczali sędziów na mecze La Ligi]]></title>
-            <link>https://www.realmadryt.pl/news/155083-the-objective-negreira-byl-jednym-z-trzech-ludzi-ktorzy-wyznaczali-sedziow-na-mecze-la-ligi</link>
-            <pubDate>Sun, 20 Dec 2026 11:30:00 GMT</pubDate>
-            <description><![CDATA[Nowe dokumenty obciążają Negreirę?]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Castilla żegna 2026 rok]]></title>
-            <link>https://www.realmadryt.pl/news/155074-castilla-zegna-2026-rok</link>
-            <pubDate>Sun, 20 Dec 2026 10:40:00 GMT</pubDate>
-            <description><![CDATA[W ostatnim meczu zagra z Huescą]]></description>
         </item>
         
 </channel>
