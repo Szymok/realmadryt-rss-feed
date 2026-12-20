@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 20 Dec 2026 01:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:48:18 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Który letni transfer Realu Madryt oceniasz obecnie najwyżej?]]></title>
+            <link>https://www.realmadryt.pl/news/155069-glos-kibica-ktory-letni-transfer-realu-madryt-oceniasz-obecnie-najwyzej</link>
+            <pubDate>Sun, 20 Dec 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do dzisiejszej ankiety]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Joyeux anniversaire, Kylian!]]></title>
+            <link>https://www.realmadryt.pl/news/155078-joyeux-anniversaire-kylian</link>
+            <pubDate>Sun, 20 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Sto lat!]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155079-dzisiejsze-okladki</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155061-kadra-na-deportivo-a-coruna</link>
             <pubDate>Sat, 19 Dec 2026 14:10:00 GMT</pubDate>
             <description><![CDATA[Na liście brakuje trzech graczy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Telewizyjny terminarz 17. kolejki La Ligi]]></title>
-            <link>https://www.realmadryt.pl/news/155058-telewizyjny-terminarz-17-kolejki-la-ligi</link>
-            <pubDate>Sat, 19 Dec 2026 13:00:00 GMT</pubDate>
-            <description><![CDATA[Dwa kanały, dwie pary komentatorów]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Ostatni trening przed Deportivo A Coruña]]></title>
-            <link>https://www.realmadryt.pl/news/155060-ostatni-trening-przed-deportivo-a-coruna</link>
-            <pubDate>Sat, 19 Dec 2026 12:23:00 GMT</pubDate>
-            <description><![CDATA[Królewscy zakończyli przygotowania do meczu]]></description>
         </item>
         
 </channel>
