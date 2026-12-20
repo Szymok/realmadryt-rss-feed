@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 19 Dec 2026 22:32:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:26:00 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155079-dzisiejsze-okladki</link>
+            <pubDate>Sun, 20 Dec 2026 00:36:00 GMT</pubDate>
+            <description><![CDATA[„Supermecz”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Królewskie z awansem w Pucharze Królowej, Wieczerzak z pierwszym powołaniem]]></title>
             <link>https://www.realmadryt.pl/news/155073-krolewskie-z-awansem-w-pucharze-krolowej-wieczerzak-z-pierwszym-powolaniem</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155060-ostatni-trening-przed-deportivo-a-coruna</link>
             <pubDate>Sat, 19 Dec 2026 12:23:00 GMT</pubDate>
             <description><![CDATA[Królewscy zakończyli przygotowania do meczu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mourinho: W sprawie Endricka przeszkadza mi to, że wypowiadają się ci, którzy nie powinni tego robić]]></title>
-            <link>https://www.realmadryt.pl/news/155059-mourinho-w-sprawie-endricka-przeszkadza-mi-to-ze-wypowiadaja-sie-ci-ktorzy-nie-powinni-tego-robic</link>
-            <pubDate>Sat, 19 Dec 2026 11:34:00 GMT</pubDate>
-            <description><![CDATA[Zapis przedmeczowej konferencji z trenerem]]></description>
         </item>
         
 </channel>
