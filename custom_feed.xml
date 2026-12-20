@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 20 Dec 2026 12:58:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:37:45 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Cafú: Słowa Endricka? Młodym chłopakom potrzeba cierpliwości i spokoju]]></title>
+            <link>https://www.realmadryt.pl/news/155090-cafu-slowa-endricka-mlodym-chlopakom-potrzeba-cierpliwosci-i-spokoju</link>
+            <pubDate>Sun, 20 Dec 2026 16:30:00 GMT</pubDate>
+            <description><![CDATA[Brazylijska legenda o sytuacji napastnika Królewskich]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Jantunen: Saragossa to trudny teren]]></title>
+            <link>https://www.realmadryt.pl/news/155075-jantunen-saragossa-to-trudny-teren</link>
+            <pubDate>Sun, 20 Dec 2026 15:40:00 GMT</pubDate>
+            <description><![CDATA[Wypowiedzi przed ligowym meczem]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Konaté i Mourinho mogą przegapić pierwszy mecz w 2027 roku]]></title>
+            <link>https://www.realmadryt.pl/news/155087-konate-i-mourinho-moga-przegapic-pierwszy-mecz-w-2027-roku</link>
+            <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[Obrońca i trener muszą uważać]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Álvaro Carreras i Thiago Pitarch spotkali się z kibicami]]></title>
+            <link>https://www.realmadryt.pl/news/155091-alvaro-carreras-i-thiago-pitarch-spotkali-sie-z-kibicami</link>
+            <pubDate>Sun, 20 Dec 2026 14:28:00 GMT</pubDate>
+            <description><![CDATA[Wydarzenie w hotelu NH Collection Finisterre]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Diego Villares: Kiedy Real Madryt przyciska, każdy rywal ma problemy]]></title>
+            <link>https://www.realmadryt.pl/news/155063-diego-villares-kiedy-real-madryt-przyciska-kazdy-rywal-ma-problemy</link>
+            <pubDate>Sun, 20 Dec 2026 14:20:00 GMT</pubDate>
+            <description><![CDATA[„Porównania do Valverde są dla mnie powodem do dumy”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[MARCA: Naciski Realu mogą doprowadzić do zmiany stadionu na mecz z Europą]]></title>
             <link>https://www.realmadryt.pl/news/155080-marca-naciski-realu-moga-doprowadzic-do-zmiany-stadionu-na-mecz-z-europa</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155074-castilla-zegna-2026-rok</link>
             <pubDate>Sun, 20 Dec 2026 10:40:00 GMT</pubDate>
             <description><![CDATA[W ostatnim meczu zagra z Huescą]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[AS: Real Madryt nie udostępni Bernabéu na mundial, jeśli nie odbędzie się na nim finał]]></title>
-            <link>https://www.realmadryt.pl/news/155085-as-real-madryt-nie-udostepni-bernabeu-na-mundial-jesli-nie-odbedzie-sie-na-nim-final</link>
-            <pubDate>Sun, 20 Dec 2026 10:32:00 GMT</pubDate>
-            <description><![CDATA[Coraz większy niepokój w stolicy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Javier Alberola Rojas na Deportivo]]></title>
-            <link>https://www.realmadryt.pl/news/155084-javier-alberola-rojas-na-deportivo</link>
-            <pubDate>Sun, 20 Dec 2026 10:24:00 GMT</pubDate>
-            <description><![CDATA[Sędzią VAR będzie Rubén Ávalos Barrera]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Zegar tyka]]></title>
-            <link>https://www.realmadryt.pl/news/155077-zegar-tyka</link>
-            <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
-            <description><![CDATA[Przed meczem z Deportivo]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kartka z kalendarza: 20 grudnia]]></title>
-            <link>https://www.realmadryt.pl/news/155076-kartka-z-kalendarza-20-grudnia</link>
-            <pubDate>Sun, 20 Dec 2026 09:30:00 GMT</pubDate>
-            <description><![CDATA[Wielka wygrana za Beniteza i wstyd za Capello]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Poważna kontuzja byłego obrońcy Realu wpłynie na plany Milanu odnośnie Endricka?]]></title>
-            <link>https://www.realmadryt.pl/news/155082-powazna-kontuzja-bylego-obroncy-realu-wplynie-na-plany-milanu-odnosnie-endricka</link>
-            <pubDate>Sun, 20 Dec 2026 09:06:00 GMT</pubDate>
-            <description><![CDATA[Dramat Mario Gili]]></description>
         </item>
         
 </channel>
