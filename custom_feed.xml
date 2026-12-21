@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 20 Dec 2026 23:52:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:24:31 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Vinícius odpowiedział na zaczepki kibiców i zbył Chendo [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/155105-vinicius-odpowiedzial-na-zaczepki-kibicow-i-zbyl-chendo-video</link>
+            <pubDate>Mon, 21 Dec 2026 01:43:00 GMT</pubDate>
+            <description><![CDATA[Brazylijczyk wdał się w wymianę gestów z fanami]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155108-dzisiejsze-okladki</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155094-deportivo-a-coruna-real-madryt-znamy-sklady</link>
             <pubDate>Sun, 20 Dec 2026 19:44:00 GMT</pubDate>
             <description><![CDATA[Wiemy, na kogo postawił Mourinho]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Zwycięstwo Castilli na zakończenie roku [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/155093-zwyciestwo-castilli-na-zakonczenie-roku-video</link>
-            <pubDate>Sun, 20 Dec 2026 19:09:00 GMT</pubDate>
-            <description><![CDATA[Królewscy pokonali Huescę]]></description>
         </item>
         
 </channel>
