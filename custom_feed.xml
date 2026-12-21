@@ -4,8 +4,64 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Mon, 21 Dec 2026 03:24:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:58:46 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Maciej Leszczyński występuje w programie „Barça vs Real” [NA ŻYWO]]]></title>
+            <link>https://www.realmadryt.pl/news/155111-maciej-leszczynski-wystepuje-w-programie-barca-vs-real-na-zywo</link>
+            <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+            <description><![CDATA[Start o 12:00]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Oceny zawodników po meczu z Deportivo A Coruña]]></title>
+            <link>https://www.realmadryt.pl/news/155113-oceny-zawodnikow-po-meczu-z-deportivo-a-coruna</link>
+            <pubDate>Mon, 21 Dec 2026 10:55:00 GMT</pubDate>
+            <description><![CDATA[Jak grali nasi?]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Media powielają zmyślony dialog Mbappé z Casadó [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/155112-media-powielaja-zmyslony-dialog-mbappe-z-casado-video</link>
+            <pubDate>Mon, 21 Dec 2026 10:50:00 GMT</pubDate>
+            <description><![CDATA[Co za niespodzianka]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Kartka z kalendarza: 21 grudnia]]></title>
+            <link>https://www.realmadryt.pl/news/155100-kartka-z-kalendarza-21-grudnia</link>
+            <pubDate>Mon, 21 Dec 2026 10:15:00 GMT</pubDate>
+            <description><![CDATA[Wygrana z reprezentacją Hiszpanii i transfery defensywnych pomocników]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Czy Real boi się sztucznej nawierchni? „Dość kłamstw”]]></title>
+            <link>https://www.realmadryt.pl/news/155110-czy-real-boi-sie-sztucznej-nawierchni-dosc-klamstw</link>
+            <pubDate>Mon, 21 Dec 2026 09:30:00 GMT</pubDate>
+            <description><![CDATA[Klub reaguje za kulisami na doniesienia medialne]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[„Chcemy dalej wygrywać i zdobywać trofea”]]></title>
+            <link>https://www.realmadryt.pl/news/155109-chcemy-dalej-wygrywac-i-zdobywac-trofea</link>
+            <pubDate>Mon, 21 Dec 2026 09:09:00 GMT</pubDate>
+            <description><![CDATA[Przekaz od zawodników z Riazor]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mourinho: Wynik nie oddaje trudności tego meczu]]></title>
+            <link>https://www.realmadryt.pl/news/155103-mourinho-wynik-nie-oddaje-trudnosci-tego-meczu</link>
+            <pubDate>Mon, 21 Dec 2026 08:18:00 GMT</pubDate>
+            <description><![CDATA[„Cała obrona wykonała wielką pracę”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Ocena Mourinho]]></title>
+            <link>https://www.realmadryt.pl/news/155106-glos-kibica-ocena-mourinho</link>
+            <pubDate>Mon, 21 Dec 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do dzisiejszej ankiety]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Vinícius odpowiedział na zaczepki kibiców i zbył Chendo [VIDEO]]]></title>
             <link>https://www.realmadryt.pl/news/155105-vinicius-odpowiedzial-na-zaczepki-kibicow-i-zbyl-chendo-video</link>
@@ -32,62 +88,6 @@
             <link>https://www.realmadryt.pl/news/155104-pedro-martinez-tak-jak-przewidywalismy-to-byl-bardzo-trudny-mecz</link>
             <pubDate>Sun, 20 Dec 2026 23:39:00 GMT</pubDate>
             <description><![CDATA[Konferencja prasowa po wygranej z Saragossą]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mourinho: W lidze mieliśmy jeden fatalny mecz, a w spotkaniach z Atlético i Betisem była mano negra]]></title>
-            <link>https://www.realmadryt.pl/news/155101-mourinho-w-lidze-mielismy-jeden-fatalny-mecz-a-w-spotkaniach-z-atletico-i-betisem-byla-mano-negra</link>
-            <pubDate>Sun, 20 Dec 2026 23:37:00 GMT</pubDate>
-            <description><![CDATA[Zapis pomeczowej konferencji z trenerem]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Deportivo A Coruña 0:3 Real Madryt [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/155102-deportivo-a-coruna-0-3-real-madryt-video</link>
-            <pubDate>Sun, 20 Dec 2026 23:25:00 GMT</pubDate>
-            <description><![CDATA[Skrót meczu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Diego Villares: O wszystkim zadecydowały drobne szczegóły]]></title>
-            <link>https://www.realmadryt.pl/news/155099-diego-villares-o-wszystkim-zadecydowaly-drobne-szczegoly</link>
-            <pubDate>Sun, 20 Dec 2026 23:06:00 GMT</pubDate>
-            <description><![CDATA[Pierwsze wypowiedzi z murawy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kylian Mbappé MVP meczu z Deportivo]]></title>
-            <link>https://www.realmadryt.pl/news/155098-kylian-mbappe-mvp-meczu-z-deportivo</link>
-            <pubDate>Sun, 20 Dec 2026 22:59:00 GMT</pubDate>
-            <description><![CDATA[Wyróżnienie dla Francuza]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oceń piłkarzy po meczu z Deportivo A Coruña]]></title>
-            <link>https://www.realmadryt.pl/news/155097-ocen-pilkarzy-po-meczu-z-deportivo-a-coruna</link>
-            <pubDate>Sun, 20 Dec 2026 22:54:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do wspólnego wystawiania not]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Koszykarze umocnili się na pozycji lidera]]></title>
-            <link>https://www.realmadryt.pl/news/155096-koszykarze-umocnili-sie-na-pozycji-lidera</link>
-            <pubDate>Sun, 20 Dec 2026 21:17:00 GMT</pubDate>
-            <description><![CDATA[Wyjazdowe zwycięstwo z Saragossą]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Świąteczne porządki]]></title>
-            <link>https://www.realmadryt.pl/news/155095-swiateczne-porzadki</link>
-            <pubDate>Sun, 20 Dec 2026 20:50:00 GMT</pubDate>
-            <description><![CDATA[Real zrobił swoje w A Coruñi]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Deportivo A Coruña – Real Madryt: Znamy składy!]]></title>
-            <link>https://www.realmadryt.pl/news/155094-deportivo-a-coruna-real-madryt-znamy-sklady</link>
-            <pubDate>Sun, 20 Dec 2026 19:44:00 GMT</pubDate>
-            <description><![CDATA[Wiemy, na kogo postawił Mourinho]]></description>
         </item>
         
 </channel>
