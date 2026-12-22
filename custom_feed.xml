@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Mon, 21 Dec 2026 20:05:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:06:33 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155128-dzisiejsze-okladki</link>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Piłkarz kompletny”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Real wygrał wszystkie mecze w tym sezonie bez Viníciusa w pierwszym składzie]]></title>
             <link>https://www.realmadryt.pl/news/155122-real-wygral-wszystkie-mecze-w-tym-sezonie-bez-viniciusa-w-pierwszym-skladzie</link>
@@ -49,6 +56,13 @@
         </item>
         
         <item>
+            <title><![CDATA[Mecz na Santiago Bernabéu – jak zaplanować wymarzoną wyprawę do Madrytu?]]></title>
+            <link>https://www.realmadryt.pl/news/155124-mecz-na-santiago-bernabeu-jak-zaplanowac-wymarzona-wyprawe-do-madrytu</link>
+            <pubDate>Mon, 21 Dec 2026 16:30:00 GMT</pubDate>
+            <description><![CDATA[Artykuł sponsorowany]]></description>
+        </item>
+        
+        <item>
             <title><![CDATA[Mbappé strzelał gole wszystkim 25 rywalom w La Lidze]]></title>
             <link>https://www.realmadryt.pl/news/155114-mbappe-strzelal-gole-wszystkim-25-rywalom-w-la-lidze</link>
             <pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155113-oceny-zawodnikow-po-meczu-z-deportivo-a-coruna</link>
             <pubDate>Mon, 21 Dec 2026 10:55:00 GMT</pubDate>
             <description><![CDATA[Jak grali nasi?]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Media powielają zmyślony dialog Mbappé z Casadó [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/155112-media-powielaja-zmyslony-dialog-mbappe-z-casado-video</link>
-            <pubDate>Mon, 21 Dec 2026 10:50:00 GMT</pubDate>
-            <description><![CDATA[Co za niespodzianka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kartka z kalendarza: 21 grudnia]]></title>
-            <link>https://www.realmadryt.pl/news/155100-kartka-z-kalendarza-21-grudnia</link>
-            <pubDate>Mon, 21 Dec 2026 10:15:00 GMT</pubDate>
-            <description><![CDATA[Wygrana z reprezentacją Hiszpanii i transfery defensywnych pomocników]]></description>
         </item>
         
 </channel>
