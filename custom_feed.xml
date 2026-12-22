@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Tue, 22 Dec 2026 02:06:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:48:40 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Pichichi, Zamora, Asistencias]]></title>
+            <link>https://www.realmadryt.pl/news/155127-pichichi-zamora-asistencias</link>
+            <pubDate>Tue, 22 Dec 2026 09:09:00 GMT</pubDate>
+            <description><![CDATA[Podsumowanie statystyk po 17. kolejce]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[SER: Sędziowie domagają się pilnego spotkania z federacją w sprawie Mourinho]]></title>
+            <link>https://www.realmadryt.pl/news/155132-ser-sedziowie-domagaja-sie-pilnego-spotkania-z-federacja-w-sprawie-mourinho</link>
+            <pubDate>Tue, 22 Dec 2026 09:05:00 GMT</pubDate>
+            <description><![CDATA[Arbitrzy gromadzą wypowiedzi trenera]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[„Wierzę, że powrót Benzemy do Lyonu jest możliwy”]]></title>
+            <link>https://www.realmadryt.pl/news/155125-wierze-ze-powrot-benzemy-do-lyonu-jest-mozliwy</link>
+            <pubDate>Tue, 22 Dec 2026 08:18:00 GMT</pubDate>
+            <description><![CDATA[Karim wróci do Europy?]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Kontrakt Rodrygo]]></title>
+            <link>https://www.realmadryt.pl/news/155130-glos-kibica-kontrakt-rodrygo</link>
+            <pubDate>Tue, 22 Dec 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do dzisiejszej ankiety]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[„Sędziowie mają już serdecznie dość Mourinho, powinien zostać ukarany”]]></title>
+            <link>https://www.realmadryt.pl/news/155129-sedziowie-maja-juz-serdecznie-dosc-mourinho-powinien-zostac-ukarany</link>
+            <pubDate>Tue, 22 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Przekaz z Katalonii]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155128-dzisiejsze-okladki</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155116-siedem-interwencji-courtois-i-udzial-mbappe-przy-wszystkich-golach</link>
             <pubDate>Mon, 21 Dec 2026 16:33:00 GMT</pubDate>
             <description><![CDATA[Belg znowu musiał ratować Real]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mecz na Santiago Bernabéu – jak zaplanować wymarzoną wyprawę do Madrytu?]]></title>
-            <link>https://www.realmadryt.pl/news/155124-mecz-na-santiago-bernabeu-jak-zaplanowac-wymarzona-wyprawe-do-madrytu</link>
-            <pubDate>Mon, 21 Dec 2026 16:30:00 GMT</pubDate>
-            <description><![CDATA[Artykuł sponsorowany]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mbappé strzelał gole wszystkim 25 rywalom w La Lidze]]></title>
-            <link>https://www.realmadryt.pl/news/155114-mbappe-strzelal-gole-wszystkim-25-rywalom-w-la-lidze</link>
-            <pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
-            <description><![CDATA[Deportivo kolejną ofiarą Francuza]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Vinícius wrócił do Brazylii: „Tydzień spokoju”]]></title>
-            <link>https://www.realmadryt.pl/news/155115-vinicius-wrocil-do-brazylii-tydzien-spokoju</link>
-            <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
-            <description><![CDATA[Brazylijczyk spędzi święta w swojej ojczyźnie]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Maciej Leszczyński występuje w programie „Barça vs Real” [NA ŻYWO]]]></title>
-            <link>https://www.realmadryt.pl/news/155111-maciej-leszczynski-wystepuje-w-programie-barca-vs-real-na-zywo</link>
-            <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
-            <description><![CDATA[Start o 12:00]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oceny zawodników po meczu z Deportivo A Coruña]]></title>
-            <link>https://www.realmadryt.pl/news/155113-oceny-zawodnikow-po-meczu-z-deportivo-a-coruna</link>
-            <pubDate>Mon, 21 Dec 2026 10:55:00 GMT</pubDate>
-            <description><![CDATA[Jak grali nasi?]]></description>
         </item>
         
 </channel>
