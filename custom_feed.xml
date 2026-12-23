@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:44:39 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:53:07 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Foot Mercato: UEFA rozważa utworzenie czwartych rozgrywek pucharowych]]></title>
+            <link>https://www.realmadryt.pl/news/155147-foot-mercato-uefa-rozwaza-utworzenie-czwartych-rozgrywek-pucharowych</link>
+            <pubDate>Wed, 23 Dec 2026 08:18:00 GMT</pubDate>
+            <description><![CDATA[Ma trzy pomysły]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Najlepszy piłkarz Realu w 2026 roku]]></title>
+            <link>https://www.realmadryt.pl/news/155153-glos-kibica-najlepszy-pilkarz-realu-w-2026-roku</link>
+            <pubDate>Wed, 23 Dec 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do dzisiejszej ankiety]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Prognoza Plettenberga: Olise przejdzie do Realu Madryt, pytanie tylko kiedy]]></title>
+            <link>https://www.realmadryt.pl/news/155148-prognoza-plettenberga-olise-przejdzie-do-realu-madryt-pytanie-tylko-kiedy</link>
+            <pubDate>Wed, 23 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[Znany dziennikarz przewiduje transfer Francuza]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[COPE: Bellingham chce zarabiać niemal tyle co Vinícius]]></title>
             <link>https://www.realmadryt.pl/news/155154-cope-bellingham-chce-zarabiac-niemal-tyle-co-vinicius</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/155139-bernardo-silva-ludzie-juz-wiele-razy-skreslali-viniciusa-a-on-zawsze-wraca</link>
             <pubDate>Tue, 22 Dec 2026 18:02:00 GMT</pubDate>
             <description><![CDATA[„Na każdej pozycji Valverde sprawia wrażenie najlepszego piłkarza na świecie”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Bellingham został honorowym obywatelem Dudley]]></title>
-            <link>https://www.realmadryt.pl/news/155140-bellingham-zostal-honorowym-obywatelem-dudley</link>
-            <pubDate>Tue, 22 Dec 2026 17:11:00 GMT</pubDate>
-            <description><![CDATA[Wzruszające słowa Anglika pod adresem babci]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[SER: Real rozpoczął rozmowy w sprawie nowej umowy dla Bellinghama]]></title>
-            <link>https://www.realmadryt.pl/news/155141-ser-real-rozpoczal-rozmowy-w-sprawie-nowej-umowy-dla-bellinghama</link>
-            <pubDate>Tue, 22 Dec 2026 16:20:00 GMT</pubDate>
-            <description><![CDATA[Obecna wygasa w 2029 roku]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Mur Courtois]]></title>
-            <link>https://www.realmadryt.pl/news/155138-mur-courtois</link>
-            <pubDate>Tue, 22 Dec 2026 15:34:00 GMT</pubDate>
-            <description><![CDATA[Begl zmierza po czwarte Trofeo Zamora]]></description>
         </item>
         
 </channel>
