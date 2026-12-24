@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Wed, 23 Dec 2026 20:49:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:01:49 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155179-dzisiejsze-okladki</link>
+            <pubDate>Thu, 24 Dec 2026 00:39:00 GMT</pubDate>
+            <description><![CDATA[„Ochroniarze Mourinho”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Real zakończy przedwcześnie wypożyczenie Mastantuono?]]></title>
             <link>https://www.realmadryt.pl/news/155173-real-zakonczy-przedwczesnie-wypozyczenie-mastantuono</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155164-as-nie-ma-pospiechu-w-sprawie-przedluzenia-kontraktu-rodrygo</link>
             <pubDate>Wed, 23 Dec 2026 12:54:00 GMT</pubDate>
             <description><![CDATA[Brazylijczyk chce najpierw wrócić do formy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oficjalnie: Piłkarze Realu Madryt wrócą do treningów 30 grudnia]]></title>
-            <link>https://www.realmadryt.pl/news/155162-oficjalnie-pilkarze-realu-madryt-wroca-do-treningow-30-grudnia</link>
-            <pubDate>Wed, 23 Dec 2026 12:40:00 GMT</pubDate>
-            <description><![CDATA[Królewscy dostali dziewięć dni wolnego]]></description>
         </item>
         
 </channel>
