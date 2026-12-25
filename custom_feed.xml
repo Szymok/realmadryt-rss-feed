@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 25 Dec 2026 14:32:05 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 20:06:28 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Vinícius w TOP-10 zawodników z największą liczbą minut]]></title>
+            <link>https://www.realmadryt.pl/news/155210-vinicius-w-top-10-zawodnikow-z-najwieksza-liczba-minut</link>
+            <pubDate>Fri, 25 Dec 2026 20:47:00 GMT</pubDate>
+            <description><![CDATA[Mimo ogólnych odczuć Brazylijczyk wciąż dosyć regularnie gra]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Bernardo Silva biega najwięcej]]></title>
+            <link>https://www.realmadryt.pl/news/155208-bernardo-silva-biega-najwiecej</link>
+            <pubDate>Fri, 25 Dec 2026 18:36:00 GMT</pubDate>
+            <description><![CDATA[Portugalczykowi nie wyczerpują się baterie]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Rafa Nadal zostanie stałym uczestnikiem programu telewizyjnego?]]></title>
+            <link>https://www.realmadryt.pl/news/155206-rafa-nadal-zostanie-stalym-uczestnikiem-programu-telewizyjnego</link>
+            <pubDate>Fri, 25 Dec 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[Wiadomości z branży plotkarskiej]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Hazard: Nie żebym czuł się lepszy od Cristiano, ale niczego mu nie zazdrościłem]]></title>
             <link>https://www.realmadryt.pl/news/155205-hazard-nie-zebym-czul-sie-lepszy-od-cristiano-ale-niczego-mu-nie-zazdroscilem</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/155197-llorente-odejscie-do-atletico-trofea-to-nie-wszystko-niektorzy-tego-nie-zrozumieja</link>
             <pubDate>Fri, 25 Dec 2026 08:10:00 GMT</pubDate>
             <description><![CDATA[„Liga Mistrzów na Metropolitano byłaby bardziej wyjątkowa niż mundial”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[GŁOS KIBICA: Styczniowe odejście Viníciusa]]></title>
-            <link>https://www.realmadryt.pl/news/155196-glos-kibica-styczniowe-odejscie-viniciusa</link>
-            <pubDate>Fri, 25 Dec 2026 07:25:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Vinícius: Messi czy Cristiano? Obaj!]]></title>
-            <link>https://www.realmadryt.pl/news/155195-vinicius-messi-czy-cristiano-obaj</link>
-            <pubDate>Fri, 25 Dec 2026 07:00:00 GMT</pubDate>
-            <description><![CDATA[Zaskakująca odpowiedź Brazylijczyka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[The Times: Arsenal analizuje ponowienie starań o Viníciusa]]></title>
-            <link>https://www.realmadryt.pl/news/155194-the-times-arsenal-analizuje-ponowienie-staran-o-viniciusa</link>
-            <pubDate>Fri, 25 Dec 2026 05:30:00 GMT</pubDate>
-            <description><![CDATA[Kolejne informacje z Anglii]]></description>
         </item>
         
 </channel>
