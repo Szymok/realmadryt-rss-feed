@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Thu, 24 Dec 2026 20:29:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:34:14 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155198-dzisiejsze-okladki</link>
+            <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Courtois rzuca wyzwanie Ikerowi”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[AS: Endrick nadal liczy na odejście z Realu]]></title>
             <link>https://www.realmadryt.pl/news/155192-as-endrick-nadal-liczy-na-odejscie-z-realu</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155183-howden-w-poprzednim-sezonie-kontuzje-kosztowaly-real-madryt-najwiecej-w-europejskiej-czolowce</link>
             <pubDate>Thu, 24 Dec 2026 11:36:00 GMT</pubDate>
             <description><![CDATA[Królewscy negatywnymi liderami rocznymi oraz 6-letnimi!]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[The Guardian: Kane piłkarzem roku, Mbappé na trzecim miejscu]]></title>
-            <link>https://www.realmadryt.pl/news/155182-the-guardian-kane-pilkarzem-roku-mbappe-na-trzecim-miejscu</link>
-            <pubDate>Thu, 24 Dec 2026 09:58:00 GMT</pubDate>
-            <description><![CDATA[Anglicy ze swoim podsumowaniem]]></description>
         </item>
         
 </channel>
