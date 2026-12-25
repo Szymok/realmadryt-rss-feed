@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 25 Dec 2026 20:06:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:56:28 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155214-dzisiejsze-okladki</link>
+            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Gość dotrzymujący słowa”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Vinícius w TOP-10 zawodników z największą liczbą minut]]></title>
             <link>https://www.realmadryt.pl/news/155210-vinicius-w-top-10-zawodnikow-z-najwieksza-liczba-minut</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155193-calderon-trzeba-zapytac-viniciusa-czego-chce-ja-robilem-to-wielokrotnie</link>
             <pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
             <description><![CDATA[Były prezes o sytuacji Brazylijczyka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Llorente: Odejście do Atlético? Trofea to nie wszystko, niektórzy tego nie zrozumieją]]></title>
-            <link>https://www.realmadryt.pl/news/155197-llorente-odejscie-do-atletico-trofea-to-nie-wszystko-niektorzy-tego-nie-zrozumieja</link>
-            <pubDate>Fri, 25 Dec 2026 08:10:00 GMT</pubDate>
-            <description><![CDATA[„Liga Mistrzów na Metropolitano byłaby bardziej wyjątkowa niż mundial”]]></description>
         </item>
         
 </channel>
