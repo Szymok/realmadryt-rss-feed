@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 26 Dec 2026 16:50:29 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:35:44 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Prezes Federacji: To Hiszpania powinna gościć finał mundialu]]></title>
+            <link>https://www.realmadryt.pl/news/155228-prezes-federacji-to-hiszpania-powinna-goscic-final-mundialu</link>
+            <pubDate>Sat, 26 Dec 2026 20:03:00 GMT</pubDate>
+            <description><![CDATA[„Metropolitano chce się wycofać? Nie ma nowych informacji”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Arbeloa z serią 10 meczów bez wygranej i coraz bliższym zwolnieniem?]]></title>
+            <link>https://www.realmadryt.pl/news/155222-arbeloa-z-seria-10-meczow-bez-wygranej-i-coraz-blizszym-zwolnieniem</link>
+            <pubDate>Sat, 26 Dec 2026 18:21:00 GMT</pubDate>
+            <description><![CDATA[Fulham Hiszpana tuż nad strefą spadkową]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Asencio: Na miejscu Endricka posłuchałbym Mourinho]]></title>
             <link>https://www.realmadryt.pl/news/155221-asencio-na-miejscu-endricka-posluchalbym-mourinho</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155213-glos-kibica-historyczne-courtois-vs-casillas</link>
             <pubDate>Sat, 26 Dec 2026 07:25:00 GMT</pubDate>
             <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[„W Premier League z supergwiazd na miarę Viníciusa mamy tylko Haalanda, oby tu przyszedł”]]></title>
-            <link>https://www.realmadryt.pl/news/155209-w-premier-league-z-supergwiazd-na-miare-viniciusa-mamy-tylko-haalanda-oby-tu-przyszedl</link>
-            <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-            <description><![CDATA[Komentarz legendy Arsenalu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Romano: W sprawie Viníciusa panuje cisza, dużo mówi się tylko w środowisku i wśród agentów]]></title>
-            <link>https://www.realmadryt.pl/news/155207-romano-w-sprawie-viniciusa-panuje-cisza-duzo-mowi-sie-tylko-w-srodowisku-i-wsrod-agentow</link>
-            <pubDate>Sat, 26 Dec 2026 05:30:00 GMT</pubDate>
-            <description><![CDATA[Włoch uspokaja po plotkach z Anglii]]></description>
         </item>
         
 </channel>
