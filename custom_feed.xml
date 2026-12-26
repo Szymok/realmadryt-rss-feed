@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 26 Dec 2026 11:10:46 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:50:29 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Asencio: Na miejscu Endricka posłuchałbym Mourinho]]></title>
+            <link>https://www.realmadryt.pl/news/155221-asencio-na-miejscu-endricka-posluchalbym-mourinho</link>
+            <pubDate>Sat, 26 Dec 2026 16:51:00 GMT</pubDate>
+            <description><![CDATA[„Kolejna kontuzja to był bardzo mocny cios psychiczny”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Dumfries: W Realu gram mniej niż chcę, konkurencja jest mordercza]]></title>
+            <link>https://www.realmadryt.pl/news/155220-dumfries-w-realu-gram-mniej-niz-chce-konkurencja-jest-mordercza</link>
+            <pubDate>Sat, 26 Dec 2026 14:58:00 GMT</pubDate>
+            <description><![CDATA[Holender o Królewskich i swojej działalności poza boiskiem]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[AS: Zima będzie długa i nie można zagwarantować, że ws. Viníciusa nie dojdzie do poważnych ruchów]]></title>
+            <link>https://www.realmadryt.pl/news/155219-as-zima-bedzie-dluga-i-nie-mozna-zagwarantowac-ze-ws-viniciusa-nie-dojdzie-do-powaznych-ruchow</link>
+            <pubDate>Sat, 26 Dec 2026 13:18:00 GMT</pubDate>
+            <description><![CDATA[Otoczenie Brazylijczyka sonduje rynek, Real liczy na gracza]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[The Athletic: Real nie planuje zimą żadnego ruchu, w kontekście lata obserwuje Jacobo i Paza]]></title>
             <link>https://www.realmadryt.pl/news/155218-the-athletic-real-nie-planuje-zima-zadnego-ruchu-w-kontekscie-lata-obserwuje-jacobo-i-paza</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/155207-romano-w-sprawie-viniciusa-panuje-cisza-duzo-mowi-sie-tylko-w-srodowisku-i-wsrod-agentow</link>
             <pubDate>Sat, 26 Dec 2026 05:30:00 GMT</pubDate>
             <description><![CDATA[Włoch uspokaja po plotkach z Anglii]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Dzisiejsze okładki]]></title>
-            <link>https://www.realmadryt.pl/news/155214-dzisiejsze-okladki</link>
-            <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[„Gość dotrzymujący słowa”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Vinícius w TOP-10 zawodników z największą liczbą minut]]></title>
-            <link>https://www.realmadryt.pl/news/155210-vinicius-w-top-10-zawodnikow-z-najwieksza-liczba-minut</link>
-            <pubDate>Fri, 25 Dec 2026 20:47:00 GMT</pubDate>
-            <description><![CDATA[Mimo ogólnych odczuć Brazylijczyk wciąż dosyć regularnie gra]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Bernardo Silva biega najwięcej]]></title>
-            <link>https://www.realmadryt.pl/news/155208-bernardo-silva-biega-najwiecej</link>
-            <pubDate>Fri, 25 Dec 2026 18:36:00 GMT</pubDate>
-            <description><![CDATA[Portugalczykowi nie wyczerpują się baterie]]></description>
         </item>
         
 </channel>
