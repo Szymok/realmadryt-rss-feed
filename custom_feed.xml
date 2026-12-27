@@ -4,8 +4,29 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sat, 26 Dec 2026 20:35:44 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:01:48 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155236-dzisiejsze-okladki</link>
+            <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Cucurella kończy karuzelę”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Cortegana: Real rozmawia z Racingiem o wypożyczeniu Pitarcha]]></title>
+            <link>https://www.realmadryt.pl/news/155235-cortegana-real-rozmawia-z-racingiem-o-wypozyczeniu-pitarcha</link>
+            <pubDate>Sat, 26 Dec 2026 23:38:00 GMT</pubDate>
+            <description><![CDATA[Chociaż Mourinho absolutnie wykluczył jego odejście]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Lula: Ostatnim wielkim piłkarzem urodzonym w Brazylii był Neymar]]></title>
+            <link>https://www.realmadryt.pl/news/155232-lula-ostatnim-wielkim-pilkarzem-urodzonym-w-brazylii-byl-neymar</link>
+            <pubDate>Sat, 26 Dec 2026 22:20:00 GMT</pubDate>
+            <description><![CDATA[„Zobaczymy, czy Vinícius stanie się prawdziwą gwiazdą"]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Prezes Federacji: To Hiszpania powinna gościć finał mundialu]]></title>
             <link>https://www.realmadryt.pl/news/155228-prezes-federacji-to-hiszpania-powinna-goscic-final-mundialu</link>
@@ -67,27 +88,6 @@
             <link>https://www.realmadryt.pl/news/155215-romano-pomimo-zapytan-trent-podjal-decyzje-o-pozostaniu-w-realu-madryt</link>
             <pubDate>Sat, 26 Dec 2026 09:36:00 GMT</pubDate>
             <description><![CDATA[Anglik się nie poddaje]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Dlaczego Real Madryt nie pokazuje na socialach filmików ws. sędziów i Negreiry?]]></title>
-            <link>https://www.realmadryt.pl/news/155211-dlaczego-real-madryt-nie-pokazuje-na-socialach-filmikow-ws-sedziow-i-negreiry</link>
-            <pubDate>Sat, 26 Dec 2026 09:00:00 GMT</pubDate>
-            <description><![CDATA[Odpowiada szefa biura prasowego kampanii wyborczej Florentino]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Romano: Jest 0% szans na zimowy transfer Paza, a latem pewnie odejdzie do Realu lub Premier League]]></title>
-            <link>https://www.realmadryt.pl/news/155212-romano-jest-0-szans-na-zimowy-transfer-paza-a-latem-pewnie-odejdzie-do-realu-lub-premier-league</link>
-            <pubDate>Sat, 26 Dec 2026 08:15:00 GMT</pubDate>
-            <description><![CDATA[O Argentyńczyku marzą w Manchesterze United]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[GŁOS KIBICA: Historyczne Courtois vs Casillas]]></title>
-            <link>https://www.realmadryt.pl/news/155213-glos-kibica-historyczne-courtois-vs-casillas</link>
-            <pubDate>Sat, 26 Dec 2026 07:25:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
         </item>
         
 </channel>
