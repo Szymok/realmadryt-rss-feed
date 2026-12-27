@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 27 Dec 2026 18:01:01 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:10:33 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Legendy i obecni piłkarze wzięli udział w charytatywnej kolacji klubowej Fundacji w Dubaju]]></title>
+            <link>https://www.realmadryt.pl/news/155253-legendy-i-obecni-pilkarze-wzieli-udzial-w-charytatywnej-kolacji-klubowej-fundacji-w-dubaju</link>
+            <pubDate>Sun, 27 Dec 2026 23:04:00 GMT</pubDate>
+            <description><![CDATA[Wsparcie dla organizacji Królewskich]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mbappé odpoczywa na Maledwiach z Ester Expósito]]></title>
+            <link>https://www.realmadryt.pl/news/155245-mbappe-odpoczywa-na-maledwiach-z-ester-exposito</link>
+            <pubDate>Sun, 27 Dec 2026 19:40:00 GMT</pubDate>
+            <description><![CDATA[Para zaczęła pokazywać się na socialach]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Real Madryt U-12 gra mecz grupowy w FC Futures [NA ŻYWO]]]></title>
             <link>https://www.realmadryt.pl/news/155243-real-madryt-u-12-gra-mecz-grupowy-w-fc-futures-na-zywo</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155230-najlepsze-parady-courtois-w-realu-madryt-w-2026-roku-video</link>
             <pubDate>Sun, 27 Dec 2026 10:25:00 GMT</pubDate>
             <description><![CDATA[Filmik od Królewskich]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Koniec karuzeli na lewej obronie]]></title>
-            <link>https://www.realmadryt.pl/news/155237-koniec-karuzeli-na-lewej-obronie</link>
-            <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
-            <description><![CDATA[Odpowiedzialnym za to Marc Cucurella]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Prezes La Ligi publicznie wnosi o sprzedawanie piwa alkoholowego na stadionach]]></title>
-            <link>https://www.realmadryt.pl/news/155231-prezes-la-ligi-publicznie-wnosi-o-sprzedawanie-piwa-alkoholowego-na-stadionach</link>
-            <pubDate>Sun, 27 Dec 2026 09:40:00 GMT</pubDate>
-            <description><![CDATA[W Hiszpanii panuje (prawie) całkowity zakaz]]></description>
         </item>
         
 </channel>
