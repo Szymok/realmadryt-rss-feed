@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 27 Dec 2026 00:01:48 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:37:02 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Moretto: Florentino Pérez jest zakochany w Olise]]></title>
+            <link>https://www.realmadryt.pl/news/155233-moretto-florentino-perez-jest-zakochany-w-olise</link>
+            <pubDate>Sun, 27 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[„Nie spuszcza go z oka”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155236-dzisiejsze-okladki</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155216-wloscy-dziennikarze-utrzymuja-ze-real-porozmawia-z-fiorentina-ws-przyszlosci-franco</link>
             <pubDate>Sat, 26 Dec 2026 09:53:00 GMT</pubDate>
             <description><![CDATA[Pomimo uspokajania sytuacji przez madryckie media]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Romano: Pomimo zapytań Trent podjął decyzję o pozostaniu w Realu Madryt]]></title>
-            <link>https://www.realmadryt.pl/news/155215-romano-pomimo-zapytan-trent-podjal-decyzje-o-pozostaniu-w-realu-madryt</link>
-            <pubDate>Sat, 26 Dec 2026 09:36:00 GMT</pubDate>
-            <description><![CDATA[Anglik się nie poddaje]]></description>
         </item>
         
 </channel>
