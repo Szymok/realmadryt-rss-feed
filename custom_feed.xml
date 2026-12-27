@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 27 Dec 2026 12:05:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:01:01 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Real Madryt U-12 gra mecz grupowy w FC Futures [NA ŻYWO]]]></title>
+            <link>https://www.realmadryt.pl/news/155243-real-madryt-u-12-gra-mecz-grupowy-w-fc-futures-na-zywo</link>
+            <pubDate>Sun, 27 Dec 2026 18:30:00 GMT</pubDate>
+            <description><![CDATA[Początek spotkania o 20:00]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[„Nie przepadał za książkami, ale był dobrym, zdyscyplinowanym uczniem”]]></title>
+            <link>https://www.realmadryt.pl/news/155244-nie-przepadal-za-ksiazkami-ale-byl-dobrym-zdyscyplinowanym-uczniem</link>
+            <pubDate>Sun, 27 Dec 2026 18:18:00 GMT</pubDate>
+            <description><![CDATA[Wywiad z odkrywcą talentu Diomandé]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Przedłużenie kontraktu ma swoje konsekwencje]]></title>
+            <link>https://www.realmadryt.pl/news/155242-przedluzenie-kontraktu-ma-swoje-konsekwencje</link>
+            <pubDate>Sun, 27 Dec 2026 17:10:00 GMT</pubDate>
+            <description><![CDATA[Odejście Viníciusa w styczniu jest bardzo mało prawdopodobne]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Mourinho dalej od Barcelony, ale z opanowaną szatnią]]></title>
+            <link>https://www.realmadryt.pl/news/155241-mourinho-dalej-od-barcelony-ale-z-opanowana-szatnia</link>
+            <pubDate>Sun, 27 Dec 2026 16:42:00 GMT</pubDate>
+            <description><![CDATA[Porównanie obecnej sytuacji z tą sprzed roku]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[SER: Real i Racing finalizują wypożyczenie Thiago Pitarcha]]></title>
+            <link>https://www.realmadryt.pl/news/155240-ser-real-i-racing-finalizuja-wypozyczenie-thiago-pitarcha</link>
+            <pubDate>Sun, 27 Dec 2026 13:30:00 GMT</pubDate>
+            <description><![CDATA[Brakuje jeszcze zgody od jednej osoby]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Real Madryt może uzyskać 375 milionów euro, prawnik domaga się interwencji Komisji Europejskiej]]></title>
             <link>https://www.realmadryt.pl/news/155227-real-madryt-moze-uzyskac-375-milionow-euro-prawnik-domaga-sie-interwencji-komisji-europejskiej</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155231-prezes-la-ligi-publicznie-wnosi-o-sprzedawanie-piwa-alkoholowego-na-stadionach</link>
             <pubDate>Sun, 27 Dec 2026 09:40:00 GMT</pubDate>
             <description><![CDATA[W Hiszpanii panuje (prawie) całkowity zakaz]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Zestawienie wypłat z praw telewizyjnych La Ligi i Premier League za ostatni sezon]]></title>
-            <link>https://www.realmadryt.pl/news/155224-zestawienie-wyplat-z-praw-telewizyjnych-la-ligi-i-premier-league-za-ostatni-sezon</link>
-            <pubDate>Sun, 27 Dec 2026 08:55:00 GMT</pubDate>
-            <description><![CDATA[Królewscy znaleźliby się w dolnej części angielskiego zestawienia]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Diego: Powiedziałem Realowi Madryt, że są chyba trochę odklejeni]]></title>
-            <link>https://www.realmadryt.pl/news/155226-diego-powiedzialem-realowi-madryt-ze-sa-chyba-troche-odklejeni</link>
-            <pubDate>Sun, 27 Dec 2026 08:20:00 GMT</pubDate>
-            <description><![CDATA[„To bardzo mnie rozczarowało”]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Drugi Klasyk w sezonie]]></title>
-            <link>https://www.realmadryt.pl/news/155225-drugi-klasyk-w-sezonie</link>
-            <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
-            <description><![CDATA[Tym razem w Lidze Endesa]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[GŁOS KIBICA: Di Stéfano czy Cristiano?]]></title>
-            <link>https://www.realmadryt.pl/news/155234-glos-kibica-di-stefano-czy-cristiano</link>
-            <pubDate>Sun, 27 Dec 2026 07:25:00 GMT</pubDate>
-            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Romano: Asencio miał być w styczniu oferowany United, Interowi i Milanowi, ale doznał kontuzji]]></title>
-            <link>https://www.realmadryt.pl/news/155229-romano-asencio-mial-byc-w-styczniu-oferowany-united-interowi-i-milanowi-ale-doznal-kontuzji</link>
-            <pubDate>Sun, 27 Dec 2026 07:00:00 GMT</pubDate>
-            <description><![CDATA[Na razie temat odejścia oczywiście upadł]]></description>
         </item>
         
 </channel>
