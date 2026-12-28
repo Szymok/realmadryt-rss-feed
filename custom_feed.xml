@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Sun, 27 Dec 2026 22:10:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:06:22 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155257-dzisiejsze-okladki</link>
+            <pubDate>Mon, 28 Dec 2026 00:43:00 GMT</pubDate>
+            <description><![CDATA[„Biała pañolada”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Koszykarze z łatwością podbili Palau]]></title>
+            <link>https://www.realmadryt.pl/news/155254-koszykarze-z-latwoscia-podbili-palau</link>
+            <pubDate>Sun, 27 Dec 2026 23:13:00 GMT</pubDate>
+            <description><![CDATA[Królewscy pogłębili kryzys Barcelony]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Legendy i obecni piłkarze wzięli udział w charytatywnej kolacji klubowej Fundacji w Dubaju]]></title>
             <link>https://www.realmadryt.pl/news/155253-legendy-i-obecni-pilkarze-wzieli-udzial-w-charytatywnej-kolacji-klubowej-fundacji-w-dubaju</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155223-llull-kazdy-klasyk-jest-inna-historia</link>
             <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
             <description><![CDATA[Wypowiedzi kapitana przed meczem z Barceloną]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kartka z kalendarza: 27 grudnia]]></title>
-            <link>https://www.realmadryt.pl/news/155238-kartka-z-kalendarza-27-grudnia</link>
-            <pubDate>Sun, 27 Dec 2026 11:10:00 GMT</pubDate>
-            <description><![CDATA[Cztery wygrane u siebie]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Najlepsze parady Courtois w Realu Madryt w 2026 roku [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/155230-najlepsze-parady-courtois-w-realu-madryt-w-2026-roku-video</link>
-            <pubDate>Sun, 27 Dec 2026 10:25:00 GMT</pubDate>
-            <description><![CDATA[Filmik od Królewskich]]></description>
         </item>
         
 </channel>
