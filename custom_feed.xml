@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Mon, 28 Dec 2026 20:20:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:06:10 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155282-dzisiejsze-okladki</link>
+            <pubDate>Tue, 29 Dec 2026 00:02:00 GMT</pubDate>
+            <description><![CDATA[„Niedługo zdobędzie Złotą Piłkę”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Oficjalnie: CE Europa nie przekaże Realowi biletów na mecz pucharowy]]></title>
             <link>https://www.realmadryt.pl/news/155274-oficjalnie-ce-europa-nie-przekaze-realowi-biletow-na-mecz-pucharowy</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155261-wiele-do-odrobienia-w-eurolidze</link>
             <pubDate>Mon, 28 Dec 2026 13:01:00 GMT</pubDate>
             <description><![CDATA[Koszykarze muszą się poprawić w drugiej rundzie]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Media: Thiago Pitarch o krok od Racingu [AKTUALIZACJA #1]]]></title>
-            <link>https://www.realmadryt.pl/news/155263-media-thiago-pitarch-o-krok-od-racingu-aktualizacja-1</link>
-            <pubDate>Mon, 28 Dec 2026 12:41:00 GMT</pubDate>
-            <description><![CDATA[Real i Mourinho zgadzają się na jego wypożyczenie]]></description>
         </item>
         
 </channel>
