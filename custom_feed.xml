@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Tue, 29 Dec 2026 18:26:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:50:18 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Pedro Martínez: Jest nam przykro, że zostawiliśmy po sobie taki obraz braku rywalizacji]]></title>
+            <link>https://www.realmadryt.pl/news/155304-pedro-martinez-jest-nam-przykro-ze-zostawilismy-po-sobie-taki-obraz-braku-rywalizacji</link>
+            <pubDate>Wed, 30 Dec 2026 00:18:00 GMT</pubDate>
+            <description><![CDATA[Wypowiedzi po porażce z Dubajem]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155303-dzisiejsze-okladki</link>
+            <pubDate>Wed, 30 Dec 2026 00:15:00 GMT</pubDate>
+            <description><![CDATA[„Jeszcze trudniej”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Koszykarze żegnają rok w słabym stylu]]></title>
+            <link>https://www.realmadryt.pl/news/155301-koszykarze-zegnaja-rok-w-slabym-stylu</link>
+            <pubDate>Tue, 29 Dec 2026 23:04:00 GMT</pubDate>
+            <description><![CDATA[Porażka z Dubajem]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Real Madryt przegrywa z Betisem w finale FC Futures]]></title>
+            <link>https://www.realmadryt.pl/news/155300-real-madryt-przegrywa-z-betisem-w-finale-fc-futures</link>
+            <pubDate>Tue, 29 Dec 2026 21:09:00 GMT</pubDate>
+            <description><![CDATA[Dziesiątego tytułu nie będzie]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Finał FC Futures: Real Madryt – Real Betis [NA ŻYWO]]]></title>
+            <link>https://www.realmadryt.pl/news/155299-final-fc-futures-real-madryt-real-betis-na-zywo</link>
+            <pubDate>Tue, 29 Dec 2026 19:50:00 GMT</pubDate>
+            <description><![CDATA[Królewscy walczą o dziesiąty triumf]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Konaté: Moim celem jest zostanie najlepszym na świecie na swojej pozycji i wiem, że mogę to osiągnąć]]></title>
             <link>https://www.realmadryt.pl/news/155298-konate-moim-celem-jest-zostanie-najlepszym-na-swiecie-na-swojej-pozycji-i-wiem-ze-moge-to-osiagnac</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155293-podcast-8x13-sylwestrowe-pytania-i-odpowiedzi-noworoczny-draft</link>
             <pubDate>Tue, 29 Dec 2026 15:16:00 GMT</pubDate>
             <description><![CDATA[Zapraszamy do wysłuchania naszych opinii]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[MARCA: Kluczowy skaut Realu Madryt odchodzi do Valencii]]></title>
-            <link>https://www.realmadryt.pl/news/155290-marca-kluczowy-skaut-realu-madryt-odchodzi-do-valencii</link>
-            <pubDate>Tue, 29 Dec 2026 13:29:00 GMT</pubDate>
-            <description><![CDATA[Xavier Moncholí będzie pracował dla Nietoperzy]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Remontada z Juventusem i golazo Pavlina! Real Madryt w finale FC Futures]]></title>
-            <link>https://www.realmadryt.pl/news/155291-remontada-z-juventusem-i-golazo-pavlina-real-madryt-w-finale-fc-futures</link>
-            <pubDate>Tue, 29 Dec 2026 12:44:00 GMT</pubDate>
-            <description><![CDATA[Finał jeszcze dzisiaj]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Półfinały FC Futures: Juventus – Real Madryt [NA ŻYWO]]]></title>
-            <link>https://www.realmadryt.pl/news/155283-polfinaly-fc-futures-juventus-real-madryt-na-zywo</link>
-            <pubDate>Tue, 29 Dec 2026 11:50:00 GMT</pubDate>
-            <description><![CDATA[Młodzicy walczą o finał]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Pedro Martínez: Mecze z Dubajem są bardzo fizyczne]]></title>
-            <link>https://www.realmadryt.pl/news/155278-pedro-martinez-mecze-z-dubajem-sa-bardzo-fizyczne</link>
-            <pubDate>Tue, 29 Dec 2026 11:34:00 GMT</pubDate>
-            <description><![CDATA[Wypowiedzi przed spotkaniem w Eurolidze]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Oficjalnie: Thiago Pitarch wypożyczony do Racingu Santander]]></title>
-            <link>https://www.realmadryt.pl/news/155288-oficjalnie-thiago-pitarch-wypozyczony-do-racingu-santander</link>
-            <pubDate>Tue, 29 Dec 2026 10:52:00 GMT</pubDate>
-            <description><![CDATA[19-latek trafia do beniaminka]]></description>
         </item>
         
 </channel>
