@@ -4,8 +4,15 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Wed, 30 Dec 2026 19:27:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:34:06 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155330-dzisiejsze-okladki</link>
+            <pubDate>Thu, 31 Dec 2026 00:27:00 GMT</pubDate>
+            <description><![CDATA[„Złoty 2026 rok”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Doradca Laporty: Real w Negreirze znalazł idealną żyłę złota, żeby próbować usprawiedliwiać to, co dzieje się u nich]]></title>
             <link>https://www.realmadryt.pl/news/155326-doradca-laporty-real-w-negreirze-znalazl-idealna-zyle-zlota-zeby-probowac-usprawiedliwiac-to-co-dzieje-sie-u-nich</link>
@@ -81,13 +88,6 @@
             <link>https://www.realmadryt.pl/news/155316-racing-zarejestruje-thiago-pitarcha-w-rezerwach</link>
             <pubDate>Wed, 30 Dec 2026 13:36:00 GMT</pubDate>
             <description><![CDATA[Klub z Santander powtórzy manewr Realu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[AS: Mourinho widzi w Trencie także środkowego pomocnika]]></title>
-            <link>https://www.realmadryt.pl/news/155315-as-mourinho-widzi-w-trencie-takze-srodkowego-pomocnika</link>
-            <pubDate>Wed, 30 Dec 2026 13:00:00 GMT</pubDate>
-            <description><![CDATA[Dlatego zgodził się na odejście Thiago]]></description>
         </item>
         
 </channel>
