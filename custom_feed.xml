@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Thu, 31 Dec 2026 00:34:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:20:58 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Idealny transfer]]></title>
+            <link>https://www.realmadryt.pl/news/155327-idealny-transfer</link>
+            <pubDate>Thu, 31 Dec 2026 08:15:00 GMT</pubDate>
+            <description><![CDATA[Konaté spełnia oczekiwania]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Real Madryt strzela najwięcej goli od dekady]]></title>
+            <link>https://www.realmadryt.pl/news/155289-real-madryt-strzela-najwiecej-goli-od-dekady</link>
+            <pubDate>Thu, 31 Dec 2026 07:50:00 GMT</pubDate>
+            <description><![CDATA[Królewscy zdobyli 47 bramek w pierwszych 18 meczach La Ligi]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[GŁOS KIBICA: Drużyna Jarka czy Macieja?]]></title>
+            <link>https://www.realmadryt.pl/news/155329-glos-kibica-druzyna-jarka-czy-macieja</link>
+            <pubDate>Thu, 31 Dec 2026 07:25:00 GMT</pubDate>
+            <description><![CDATA[Zapraszamy do naszej ankiety]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Llopis: Gdy Courtois był kontuzjowany, to pomagał nam w analizie gry i rozwoju Łunina]]></title>
+            <link>https://www.realmadryt.pl/news/155328-llopis-gdy-courtois-byl-kontuzjowany-to-pomagal-nam-w-analizie-gry-i-rozwoju-lunina</link>
+            <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
+            <description><![CDATA[„Thibaut wyprzedza wszystkich o lata świetlne”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Robbie Keane: Haaland? Nie sądzę, żeby Mbappé był zadowolony, gdyby musiał przenieść się na lewą stronę]]></title>
+            <link>https://www.realmadryt.pl/news/155324-robbie-keane-haaland-nie-sadze-zeby-mbappe-byl-zadowolony-gdyby-musial-przeniesc-sie-na-lewa-strone</link>
+            <pubDate>Thu, 31 Dec 2026 05:30:00 GMT</pubDate>
+            <description><![CDATA[„Największe kluby będą o niego walczyć”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Dzisiejsze okładki]]></title>
             <link>https://www.realmadryt.pl/news/155330-dzisiejsze-okladki</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155320-romano-manchester-united-pytal-o-militao-i-rudigera-ale-real-nie-chce-ich-sprzedawac</link>
             <pubDate>Wed, 30 Dec 2026 17:50:00 GMT</pubDate>
             <description><![CDATA[Włoch o ruchach wokół graczy Królewskich]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Czwarta próba Militão]]></title>
-            <link>https://www.realmadryt.pl/news/155314-czwarta-proba-militao</link>
-            <pubDate>Wed, 30 Dec 2026 16:06:00 GMT</pubDate>
-            <description><![CDATA[Brazylijczyk wróci jeszcze kiedyś do dawnej formy?]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Real Madryt składa kondolencje po tragedii w Brazylii]]></title>
-            <link>https://www.realmadryt.pl/news/155318-real-madryt-sklada-kondolencje-po-tragedii-w-brazylii</link>
-            <pubDate>Wed, 30 Dec 2026 15:25:00 GMT</pubDate>
-            <description><![CDATA[Komunikat klubu]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Thiago: Wypożyczenie było najlepszym rozwiązaniem zarówno dla Realu Madryt, jak i dla mnie]]></title>
-            <link>https://www.realmadryt.pl/news/155317-thiago-wypozyczenie-bylo-najlepszym-rozwiazaniem-zarowno-dla-realu-madryt-jak-i-dla-mnie</link>
-            <pubDate>Wed, 30 Dec 2026 15:15:00 GMT</pubDate>
-            <description><![CDATA[Konferencja prasowa z udziałem pomocnika]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Wszystkie gole Viníciusa w 2026 roku [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/155310-wszystkie-gole-viniciusa-w-2026-roku-video</link>
-            <pubDate>Wed, 30 Dec 2026 14:25:00 GMT</pubDate>
-            <description><![CDATA[Brazylijczyk błyszczał zwłaszcza wiosną]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Racing zarejestruje Thiago Pitarcha w rezerwach]]></title>
-            <link>https://www.realmadryt.pl/news/155316-racing-zarejestruje-thiago-pitarcha-w-rezerwach</link>
-            <pubDate>Wed, 30 Dec 2026 13:36:00 GMT</pubDate>
-            <description><![CDATA[Klub z Santander powtórzy manewr Realu]]></description>
         </item>
         
 </channel>
