@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Thu, 31 Dec 2026 21:31:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:07:34 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155371-dzisiejsze-okladki</link>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Gorzki Sylwester”]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Rüdiger wszedł w ostatnie półrocze swojego kontraktu]]></title>
+            <link>https://www.realmadryt.pl/news/155345-rudiger-wszedl-w-ostatnie-polrocze-swojego-kontraktu</link>
+            <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[Niejasna sytuacja Mendy'ego]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Kulisy otwartego treningu [VIDEO]]]></title>
             <link>https://www.realmadryt.pl/news/155370-kulisy-otwartego-treningu-video</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155358-romano-jj-gabriel-do-realu-madryt-here-we-go</link>
             <pubDate>Thu, 31 Dec 2026 16:07:00 GMT</pubDate>
             <description><![CDATA[Anglik podpisał już kontrakt z Królewskimi]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Diomandé: Musimy być jak rodzina, by zdobywać wszystkie możliwe trofea]]></title>
-            <link>https://www.realmadryt.pl/news/155357-diomande-musimy-byc-jak-rodzina-by-zdobywac-wszystkie-mozliwe-trofea</link>
-            <pubDate>Thu, 31 Dec 2026 15:57:00 GMT</pubDate>
-            <description><![CDATA[Kilka słów od Iworyjczyka]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Camavinga: W 2027 roku chcę pojechać na Cibeles]]></title>
-            <link>https://www.realmadryt.pl/news/155356-camavinga-w-2027-roku-chce-pojechac-na-cibeles</link>
-            <pubDate>Thu, 31 Dec 2026 15:47:00 GMT</pubDate>
-            <description><![CDATA[Potreningowy wywiad z pomocnikiem]]></description>
         </item>
         
 </channel>
