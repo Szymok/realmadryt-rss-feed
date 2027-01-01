@@ -4,8 +4,43 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 01 Jan 2027 17:44:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 22:54:09 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Johnny Davis: Zagram w Eurolidze, w Realu Madryt]]></title>
+            <link>https://www.realmadryt.pl/news/155397-johnny-davis-zagram-w-eurolidze-w-realu-madryt</link>
+            <pubDate>Fri, 01 Jan 2027 22:23:00 GMT</pubDate>
+            <description><![CDATA[Amerykanin potwierdził transfer]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Real Madryt składa kondolencje po śmierci Arthura Salesa]]></title>
+            <link>https://www.realmadryt.pl/news/155392-real-madryt-sklada-kondolencje-po-smierci-arthura-salesa</link>
+            <pubDate>Fri, 01 Jan 2027 21:25:00 GMT</pubDate>
+            <description><![CDATA[Komunikat klubu]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Del Piero: Futbolowi pomogłaby gra dziesięciu na dziesięciu]]></title>
+            <link>https://www.realmadryt.pl/news/155389-del-piero-futbolowi-pomoglaby-gra-dziesieciu-na-dziesieciu</link>
+            <pubDate>Fri, 01 Jan 2027 20:43:00 GMT</pubDate>
+            <description><![CDATA[Ciekawa propozycja zmian od legendy Juventusu]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[AS: Na Getafe bez Trenta]]></title>
+            <link>https://www.realmadryt.pl/news/155388-as-na-getafe-bez-trenta</link>
+            <pubDate>Fri, 01 Jan 2027 20:18:00 GMT</pubDate>
+            <description><![CDATA[Przeciążenie okazało się poważniejsze, niż zakładano]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Nowe życie Carlosa Espíego]]></title>
+            <link>https://www.realmadryt.pl/news/155387-nowe-zycie-carlosa-espiego</link>
+            <pubDate>Fri, 01 Jan 2027 18:46:00 GMT</pubDate>
+            <description><![CDATA[Rok temu nie miał jeszcze gola w La Lidze, a dziś strzela je w Realu]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Kontuzje także hamują Endricka]]></title>
             <link>https://www.realmadryt.pl/news/155386-kontuzje-takze-hamuja-endricka</link>
@@ -53,41 +88,6 @@
             <link>https://www.realmadryt.pl/news/155372-11-stoperow-laczonych-z-realem-madryt-w-rankingu-statystycznym-analiza</link>
             <pubDate>Fri, 01 Jan 2027 14:04:00 GMT</pubDate>
             <description><![CDATA[Jeden zdecydowany zwycięzca]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Sebastian Chabiniak w CANAL+]]></title>
-            <link>https://www.realmadryt.pl/news/155378-sebastian-chabiniak-w-canal</link>
-            <pubDate>Fri, 01 Jan 2027 12:26:00 GMT</pubDate>
-            <description><![CDATA[Zmiana na rynku komentatorskim w Polsce]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Romano: W tym roku bohaterami transferowymi mogą być Vinícius, Haaland czy Olise]]></title>
-            <link>https://www.realmadryt.pl/news/155377-romano-w-tym-roku-bohaterami-transferowymi-moga-byc-vinicius-haaland-czy-olise</link>
-            <pubDate>Fri, 01 Jan 2027 11:00:00 GMT</pubDate>
-            <description><![CDATA[Pierwsze noworoczne informacje Włocha]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Real Madryt wchodzi w rok swojego 125-lecia specjalnym logo i filmikiem [VIDEO]]]></title>
-            <link>https://www.realmadryt.pl/news/155376-real-madryt-wchodzi-w-rok-swojego-125-lecia-specjalnym-logo-i-filmikiem-video</link>
-            <pubDate>Fri, 01 Jan 2027 10:48:00 GMT</pubDate>
-            <description><![CDATA[Królewscy skończą okrągłe urodziny]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Znów pora na Łunina]]></title>
-            <link>https://www.realmadryt.pl/news/155375-znow-pora-na-lunina</link>
-            <pubDate>Fri, 01 Jan 2027 10:31:00 GMT</pubDate>
-            <description><![CDATA[Ukrainiec wraca do bramki]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Kartka z kalendarza: 1 stycznia]]></title>
-            <link>https://www.realmadryt.pl/news/155373-kartka-z-kalendarza-1-stycznia</link>
-            <pubDate>Fri, 01 Jan 2027 10:30:00 GMT</pubDate>
-            <description><![CDATA[Urodziny byłego snajpera z Chorwacji]]></description>
         </item>
         
 </channel>
