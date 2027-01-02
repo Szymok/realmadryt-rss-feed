@@ -4,8 +4,22 @@
     <title>RealMadryt.pl custom feed</title>
     <link>https://www.realmadryt.pl/aktualnosci</link>
     <description>Custom feed from realmadryt.pl</description>
-    <lastBuildDate>Fri, 01 Jan 2027 22:54:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:01:00 GMT</lastBuildDate>
     
+        <item>
+            <title><![CDATA[Espanyol przed derbami z Barçą: „Historia stawia każdego na właściwym miejscu, nasza karta jest czysta” [VIDEO]]]></title>
+            <link>https://www.realmadryt.pl/news/155402-espanyol-przed-derbami-z-barca-historia-stawia-kazdego-na-wlasciwym-miejscu-nasza-karta-jest-czysta-video</link>
+            <pubDate>Sat, 02 Jan 2027 00:14:00 GMT</pubDate>
+            <description><![CDATA[Atak na uczciwość lokalnego rywala]]></description>
+        </item>
+        
+        <item>
+            <title><![CDATA[Dzisiejsze okładki]]></title>
+            <link>https://www.realmadryt.pl/news/155401-dzisiejsze-okladki</link>
+            <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+            <description><![CDATA[„Rok udowodnienia swojej wartości”]]></description>
+        </item>
+        
         <item>
             <title><![CDATA[Johnny Davis: Zagram w Eurolidze, w Realu Madryt]]></title>
             <link>https://www.realmadryt.pl/news/155397-johnny-davis-zagram-w-eurolidze-w-realu-madryt</link>
@@ -74,20 +88,6 @@
             <link>https://www.realmadryt.pl/news/155380-oficjalnie-europa-ostrzega-socios-przed-odsprzedaza-biletow-na-mecz-z-realem-madryt</link>
             <pubDate>Fri, 01 Jan 2027 15:05:00 GMT</pubDate>
             <description><![CDATA[Klub ma mniej biletów niż socios]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[Real Madryt obserwuje Johnny’ego Davisa]]></title>
-            <link>https://www.realmadryt.pl/news/155379-real-madryt-obserwuje-johnny-ego-davisa</link>
-            <pubDate>Fri, 01 Jan 2027 14:50:00 GMT</pubDate>
-            <description><![CDATA[Potencjalne wzmocnienie dla koszykarskiej drużyny]]></description>
-        </item>
-        
-        <item>
-            <title><![CDATA[11 stoperów łączonych z Realem Madryt w rankingu statystycznym [ANALIZA]]]></title>
-            <link>https://www.realmadryt.pl/news/155372-11-stoperow-laczonych-z-realem-madryt-w-rankingu-statystycznym-analiza</link>
-            <pubDate>Fri, 01 Jan 2027 14:04:00 GMT</pubDate>
-            <description><![CDATA[Jeden zdecydowany zwycięzca]]></description>
         </item>
         
 </channel>
